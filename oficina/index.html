@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller de Plantillas | +60 Proyectos de Plantillas y Guías de Madera</title>
+    <meta name="description" content="+60 proyectos de plantillas y dispositivos de madera para equipar tu taller y sacar el máximo provecho de tus herramientas. Planos técnicos con medidas acotadas en milímetros, listas de materiales y el paso a paso de fabricación." />
+
+    <!-- Cloaker: Renderiza página White sem redirecionar a URL se não tiver cl=no -->
+    <script>
+      (function() {
+        try {
+          var isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+          var params = new URLSearchParams(window.location.search);
+          if (!isLocal && params.get('cl') !== 'no') {
+            fetch('/oficina/white.html')
+              .then(function(r) { return r.text(); })
+              .then(function(html) {
+                document.open();
+                document.write(html);
+                document.close();
+              });
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- UTMify / React JSON circular fix -->
+    <script>
+      const originalStringify = JSON.stringify;
+      JSON.stringify = function (value, replacer, space) {
+        try {
+          return originalStringify(value, replacer, space);
+        } catch (e) {
+          return originalStringify(value, (key, val) => {
+            if (val instanceof Element || val instanceof Node) {
+              return `[DOMElement ${val.tagName}]`;
+            }
+            if (typeof replacer === 'function') {
+              return replacer(key, val);
+            }
+            return val;
+          }, space);
+        }
+      };
+    </script>
+
+    <!-- UTMify Script -->
+    <script async data-utmify-prevent-subids="" data-utmify-prevent-xcod-sck="" defer src="https://cdn.utmify.com.br/scripts/utms/latest.js"></script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1682617783653396');
+      fbq('init', '1777132930322299');
+      fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
+
+    <!-- InitiateCheckout Tracking -->
+    <script>
+      document.addEventListener("click", function(e) {
+        var target = e.target && e.target.closest ? e.target.closest("a, button") : null;
+        if (!target) return;
+        var text = (target.innerText || "").toUpperCase();
+        var href = target.getAttribute("href") || "";
+        if (href.includes("kashpay.com") || text.includes("ACCEDER AL PAQUETE COMPLETO")) {
+          try {
+            if (typeof window.fbq === "function") {
+              window.fbq("track", "InitiateCheckout", {
+                content_name: "Taller de Plantillas - Catálogo Digital",
+                content_type: "product",
+                currency: "USD",
+                value: 9.90
+              });
+            }
+          } catch(err) {}
+        }
+      }, true);
+    </script>
+
+    <!-- Invisible Dynamic Currency Conversion -->
+    <script>
+      (function() {
+        const CURRENCIES = {
+          USD: { symbol: "US$", base: 9.90, old: 37.00, bonusTotal: 82.00, bonuses: [15, 12, 15, 18, 12, 10], suffix: "", format: n => n.toFixed(2).replace(".", ",") },
+          BRL: { symbol: "R$", base: 57.90, old: 197.00, bonusTotal: 480.00, bonuses: [89, 69, 89, 109, 69, 59], suffix: "", format: n => n.toFixed(2).replace(".", ",") },
+          MXN: { symbol: "$", base: 199, old: 699, bonusTotal: 1650, bonuses: [299, 239, 299, 359, 239, 199], suffix: " MXN", format: n => Math.round(n).toString() },
+          COP: { symbol: "$", base: 39900, old: 149000, bonusTotal: 349000, bonuses: [65000, 50000, 65000, 79000, 50000, 40000], suffix: " COP", format: n => Math.round(n).toLocaleString("es-CO") },
+          CLP: { symbol: "$", base: 9900, old: 37000, bonusTotal: 85000, bonuses: [15000, 12000, 15000, 19000, 12000, 10000], suffix: " CLP", format: n => Math.round(n).toLocaleString("es-CL") },
+          ARS: { symbol: "$", base: 11900, old: 44000, bonusTotal: 99000, bonuses: [18000, 14500, 18000, 22000, 14500, 12000], suffix: " ARS", format: n => Math.round(n).toLocaleString("es-AR") },
+          PEN: { symbol: "S/", base: 37.90, old: 139.00, bonusTotal: 319.00, bonuses: [59, 47, 59, 70, 47, 39], suffix: "", format: n => n.toFixed(2).replace(".", ",") },
+          EUR: { symbol: "€", base: 9.90, old: 37.00, bonusTotal: 82.00, bonuses: [15, 12, 15, 18, 12, 10], suffix: "", format: n => n.toFixed(2).replace(".", ",") },
+          UYU: { symbol: "$", base: 390, old: 1450, bonusTotal: 3400, bonuses: [620, 500, 620, 750, 500, 410], suffix: " UYU", format: n => Math.round(n).toString() },
+          CRC: { symbol: "₡", base: 5200, old: 19500, bonusTotal: 43000, bonuses: [7900, 6300, 7900, 9500, 6300, 5100], suffix: "", format: n => Math.round(n).toLocaleString("es-CR") },
+          GTQ: { symbol: "Q", base: 79, old: 290, bonusTotal: 650, bonuses: [120, 95, 120, 145, 95, 75], suffix: "", format: n => Math.round(n).toString() },
+          PYG: { symbol: "₲", base: 78000, old: 290000, bonusTotal: 650000, bonuses: [120000, 95000, 120000, 145000, 95000, 75000], suffix: "", format: n => Math.round(n).toLocaleString("es-PY") },
+          DOP: { symbol: "RD$", base: 590, old: 2200, bonusTotal: 4900, bonuses: [900, 720, 900, 1100, 720, 560], suffix: "", format: n => Math.round(n).toString() },
+          BOB: { symbol: "Bs", base: 69, old: 250, bonusTotal: 570, bonuses: [105, 85, 105, 125, 85, 65], suffix: "", format: n => Math.round(n).toString() }
+        };
+
+        const TZ_MAP = {
+          "America/Sao_Paulo": "BRL", "America/Recife": "BRL", "America/Bahia": "BRL", "America/Fortaleza": "BRL", "America/Manaus": "BRL",
+          "America/Mexico_City": "MXN", "America/Monterrey": "MXN", "America/Merida": "MXN", "America/Cancun": "MXN", "America/Tijuana": "MXN",
+          "America/Bogota": "COP", "America/Lima": "PEN", "America/Santiago": "CLP",
+          "America/Argentina/Buenos_Aires": "ARS", "America/Buenos_Aires": "ARS",
+          "Europe/Madrid": "EUR", "America/Montevideo": "UYU", "America/Costa_Rica": "CRC",
+          "America/Guatemala": "GTQ", "America/Asuncion": "PYG", "America/Santo_Domingo": "DOP", "America/La_Paz": "BOB"
+        };
+
+        function updateUI(c) {
+          window.__CURRENT_CURRENCY = c;
+          const sym = document.getElementById("currency-symbol");
+          const main = document.getElementById("price-main");
+          const old = document.getElementById("price-old");
+          const suf = document.getElementById("currency-suffix");
+          const bonusTotal = document.getElementById("bonus-total-price");
+
+          if (sym) sym.textContent = c.symbol;
+          if (main) main.textContent = c.format(c.base);
+          if (suf) suf.textContent = c.suffix || "";
+          if (old) old.textContent = "De " + c.symbol + " " + c.format(c.old) + (c.suffix || "");
+          if (bonusTotal) bonusTotal.textContent = c.symbol + " " + c.format(c.bonusTotal) + (c.suffix || "");
+
+          const bonusBadges = document.querySelectorAll(".bonus-price-orig");
+          bonusBadges.forEach(function(el, idx) {
+            if (c.bonuses && c.bonuses[idx] !== undefined) {
+              const bVal = c.bonuses[idx];
+              const formatted = typeof bVal === "number" && c.format ? c.format(bVal) : bVal;
+              el.textContent = c.symbol + (c.symbol.endsWith("$") ? "" : " ") + formatted;
+            }
+          });
+        }
+
+        async function detect() {
+          try {
+            const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+            let match = TZ_MAP[tz];
+            if (!match && tz) {
+              if (tz.includes("Sao_Paulo") || tz.includes("Brazil")) match = "BRL";
+              else if (tz.includes("Mexico")) match = "MXN";
+              else if (tz.includes("Argentina")) match = "ARS";
+              else if (tz.includes("Bogota") || tz.includes("Colombia")) match = "COP";
+              else if (tz.includes("Santiago") || tz.includes("Chile")) match = "CLP";
+              else if (tz.includes("Lima") || tz.includes("Peru")) match = "PEN";
+            }
+            if (match && CURRENCIES[match]) {
+              updateUI(CURRENCIES[match]);
+            }
+          } catch(e) {}
+
+          try {
+            const res = await fetch("https://api.country.is/");
+            if (res.ok) {
+              const data = await res.json();
+              const map = { BR: "BRL", MX: "MXN", CO: "COP", AR: "ARS", CL: "CLP", PE: "PEN", ES: "EUR", UY: "UYU", CR: "CRC", GT: "GTQ", PY: "PYG", DO: "DOP", BO: "BOB", US: "USD" };
+              const code = map[data.country];
+              if (code && CURRENCIES[code]) {
+                updateUI(CURRENCIES[code]);
+              }
+            }
+          } catch(e) {}
+        }
+
+        // Initialize and continuously apply currency conversion to all dynamic price nodes
+        let count = 0;
+        let checkInterval = setInterval(function() {
+          count++;
+          if (window.__CURRENT_CURRENCY) {
+            updateUI(window.__CURRENT_CURRENCY);
+          } else if (document.getElementById("price-main") || document.getElementById("bonus-total-price")) {
+            detect();
+          }
+          if (count > 50) clearInterval(checkInterval);
+        }, 120);
+      })();
+    </script>
+
+    <link rel="stylesheet" crossorigin href="/assets/index-DlRjH6E2.css">
+    <script type="module" crossorigin src="/assets/index-oficina-v3.js"></script>
+  </head>
+  <body>
+    <!-- Meta Pixel noscript Fallback -->
+    <noscript>
+      <img height="1" width="1" style="display:none" 
+           src="https://www.facebook.com/tr?id=1682617783653396&ev=PageView&noscript=1"/>
+      <img height="1" width="1" style="display:none" 
+           src="https://www.facebook.com/tr?id=1777132930322299&ev=PageView&noscript=1"/>
+    </noscript>
+    <div id="root"></div>
+  </body>
+</html>

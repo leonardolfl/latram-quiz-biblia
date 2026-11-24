@@ -1,16 +1,250 @@
 {
   "cleanUrls": true,
-  "redirects": [
+  "rewrites": [
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "priere.wisefull.online"
+          "value": "taller.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
         }
       ],
-      "destination": "/la-priere-sacree",
-      "permanent": false
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/white",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefull.online"
+        }
+      ],
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
     },
     {
       "source": "/",
@@ -20,25 +254,189 @@
           "value": "cigana.wisefull.online"
         }
       ],
-      "destination": "/ciganavisual",
-      "permanent": false
-    }
-  ],
-  "rewrites": [
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
     {
       "source": "/white",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        }
+      ],
       "destination": "/ciganavisual/white.html"
     },
     {
-      "source": "/white.html",
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        }
+      ],
       "destination": "/ciganavisual/white.html"
     },
     {
-      "source": "/ciganavisual/white",
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "priere.wisefull.online"
+        }
+      ],
+      "destination": "/la-priere-sacree/index.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "priere.wisefull.online"
+        }
+      ],
+      "destination": "/la-priere-sacree/index.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/oficina/index.html"
+    },
+    {
+      "source": "/oficina",
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/",
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/index.html",
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/oficina/white",
+      "destination": "/oficina/white.html"
+    },
+    {
+      "source": "/ciganavisual",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual",
       "destination": "/ciganavisual/white.html"
     },
     {
-      "source": "/ciganavisual/white.html",
+      "source": "/ciganavisual/",
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/white",
       "destination": "/ciganavisual/white.html"
     },
     {
@@ -67,60 +465,23 @@
     },
     {
       "source": "/priere",
-      "destination": "/la-priere-sacree"
+      "destination": "/la-priere-sacree/index.html"
     },
     {
       "source": "/priere/",
-      "destination": "/la-priere-sacree"
-    },
-    {
-      "source": "/ciganavisual",
-      "destination": "/ciganavisual/index.html"
-    },
-    {
-      "source": "/ciganavisual/",
-      "destination": "/ciganavisual/index.html"
-    },
-    {
-      "source": "/cigana",
-      "destination": "/ciganavisual"
-    },
-    {
-      "source": "/cigana/",
-      "destination": "/ciganavisual"
-    },
-    {
-      "source": "/white",
-      "has": [
-        {
-          "type": "host",
-          "value": "cigana.wisefull.online"
-        }
-      ],
-      "destination": "/ciganavisual/white.html"
-    },
-    {
-      "source": "/((?!assets/).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "priere.wisefull.online"
-        }
-      ],
-      "destination": "/la-priere-sacree"
-    },
-    {
-      "source": "/((?!assets|white).*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "cigana.wisefull.online"
-        }
-      ],
-      "destination": "/ciganavisual"
+      "destination": "/la-priere-sacree/index.html"
     }
   ],
   "headers": [
+    {
+      "source": "/(.*\\.html)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
     {
       "source": "/assets/(.*)",
       "headers": [
