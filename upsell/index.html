@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   
   <!-- Script Oficial de Upsell de KashPay -->
-  <script src="https://checkout.kashpay.com.br/scripts/upsell-processor.js"></script>
+  <script src="https://checkout.kashpay.com/scripts/upsell-processor.js"></script>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -406,17 +406,13 @@
 
     <!-- 1-Click Upsell CTA -->
     <div class="cta-container">
-      <!-- 
-        Botão de 1-Click Upsell:
-        Chama acceptUpsell com o link do Upsell da KashPay.
-        Por padrão utilizamos a chamada nativa da KashPay com repasse de parâmetros.
-      -->
       <button 
         type="button" 
         id="btn-accept-upsell"
         class="btn-buy"
-        onclick="handleAcceptUpsell()">
-        SÍ, QUIERO AGREGAR EL APLICATIVO COMPLETO POR $19,90 →
+        onclick="acceptUpsell('https://checkout.kashpay.com/u/ae0481af21547011')"
+        style="font-family: 'Poppins', 'Inter', sans-serif; font-size: 18px; font-weight: 700; line-height: 1.3; color: #ffffff; background: linear-gradient(180deg, #16a34a 0%, #057932 100%); border: 2px solid #22c55e; border-radius: 12px; padding: 18px 24px; cursor: pointer; text-align: center; display: block; margin: auto; width: 100%; box-shadow: 0 10px 30px rgba(5, 121, 50, 0.4); text-transform: uppercase;">
+        SÍ, QUIERO MI ACCESO
       </button>
 
       <div>
@@ -424,7 +420,7 @@
           type="button" 
           id="btn-decline-upsell"
           class="rejection-link"
-          onclick="handleDeclineUpsell()">
+          onclick="declineUpsell('https://checkout.kashpay.com/u/ae0481af21547011')">
           No gracias, prefiero dejar pasar esta oportunidad única y continuar con mi compra normal
         </button>
       </div>
@@ -442,7 +438,7 @@
 
   <footer>
     <div class="container">
-      <p>© 2026 App Maestro Pro • Taller Digital • Todos los derechos reservados.</p>
+      <p>© 2026 App Maestro Pro: Reformas, Eléctrica & Plomería 3D • Todos los derechos reservados.</p>
       <p style="margin-top: 6px; font-size: 0.75rem; color: #475569;">
         Este sitio web no forma parte ni está respaldado por Meta o Facebook Inc.
       </p>
@@ -491,7 +487,7 @@
         if (pEl) pEl.innerText = data.symbol + " " + data.price;
         if (oEl) oEl.innerText = "Valor Real: " + data.symbol + " " + data.old;
         if (nEl) nEl.innerText = data.notice;
-        if (bEl) bEl.innerText = "SÍ, QUIERO AGREGAR EL APLICATIVO POR " + data.symbol + " " + data.price + " →";
+        if (bEl) bEl.innerText = "SÍ, QUIERO MI ACCESO (" + data.symbol + " " + data.price + ") →";
       }
 
       fetch('https://ipapi.co/json/')
@@ -506,7 +502,6 @@
           updateDisplay(targetCurrency);
         })
         .catch(() => {
-          // Fallback timezone
           try {
             var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
             if (tz.includes("Mexico")) updateDisplay("MXN");
@@ -524,54 +519,43 @@
     })();
   </script>
 
-  <!-- Lógica de Ação do 1-Click Upsell & Autoclick da KashPay -->
+  <!-- Meta Pixel Tracking on Button Click -->
   <script>
-    // Link do Upsell na KashPay (configurável)
-    var KASHPAY_UPSELL_URL = "https://checkout.kashpay.com.br/u/ffb90234559c3ae7";
+    document.addEventListener('click', function(e) {
+      var target = e.target && e.target.closest ? e.target.closest('[onclick*="acceptUpsell"]') : null;
+      if (target) {
+        try {
+          if (typeof window.fbq === 'function') {
+            window.fbq('track', 'Purchase', {
+              content_name: 'App Maestro Pro: Reformas, Eléctrica & Plomería 3D',
+              content_type: 'product',
+              value: 19.90,
+              currency: 'USD'
+            });
+          }
+        } catch (err) {}
+      }
+    }, true);
+  </script>
 
-    function handleAcceptUpsell() {
-      // Dispara evento no Meta Pixel
-      try {
-        if (typeof window.fbq === 'function') {
-          window.fbq('track', 'Purchase', {
-            content_name: 'Upsell - App Maestro Pro',
-            content_type: 'product',
-            value: 19.90,
-            currency: 'USD'
-          });
-        }
-      } catch (e) {}
+  <!-- 3. SCRIPT DE AUTO-ACCEPT (CLIQUE AUTOMÁTICO) KASHPAY -->
+  <script>
+  window.addEventListener('load', function() {
+    // Define o delay de espera em milissegundos (4000 = 4 segundos)
+    const tempoEspera = 4000; 
 
-      // Executa o processador oficial de 1-Click Upsell da KashPay
-      if (typeof window.acceptUpsell === 'function') {
-        window.acceptUpsell(KASHPAY_UPSELL_URL);
+    setTimeout(function() {
+      // Procura na página pelo elemento que contém a chamada para acceptUpsell
+      var btn = document.querySelector('[onclick*="acceptUpsell"]');
+      
+      if (btn) {
+        console.log('[Auto-Accept] Iniciando compra automática...');
+        btn.click(); // Executa o clique automático no botão
       } else {
-        // Fallback caso script da KashPay não responda: redireciona mantendo query params
-        var url = new URL(KASHPAY_UPSELL_URL);
-        var currentParams = new URLSearchParams(window.location.search);
-        currentParams.forEach((val, key) => url.searchParams.set(key, val));
-        window.location.href = url.href;
+        console.warn('[Auto-Accept] Botão de upsell não encontrado na página.');
       }
-    }
-
-    function handleDeclineUpsell() {
-      if (typeof window.declineUpsell === 'function') {
-        window.declineUpsell(KASHPAY_UPSELL_URL);
-      } else {
-        // Redireciona para página de agradecimento / conclusão padrão
-        alert("¡Tu pedido principal está confirmado! Recibirás los accesos en tu correo.");
-      }
-    }
-
-    // Suporte a Autoclick caso venha com parâmetro (?autoclick=1 ou ?ks=1)
-    (function checkAutoclick() {
-      var params = new URLSearchParams(window.location.search);
-      if (params.get('autoclick') === '1') {
-        setTimeout(function() {
-          handleAcceptUpsell();
-        }, 1200);
-      }
-    })();
+    }, tempoEspera);
+  });
   </script>
 
 </body>
