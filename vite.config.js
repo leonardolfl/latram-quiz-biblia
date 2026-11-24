@@ -31,6 +31,9 @@ export default defineConfig({
           if (req.url === '/oficina/white' || req.url === '/oficina/white.html') {
             req.url = '/oficina/white.html';
           }
+          if (req.url === '/upsell' || req.url === '/upsell/') {
+            req.url = '/upsell/index.html';
+          }
           next();
         });
       },
@@ -47,6 +50,7 @@ export default defineConfig({
         white: resolve(__dirname, 'ciganavisual/white.html'),
         oficina: resolve(__dirname, 'oficina/index.html'),
         oficina_white: resolve(__dirname, 'oficina/white.html'),
+        upsell: resolve(__dirname, 'upsell/index.html'),
       },
     },
   },

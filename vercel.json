@@ -6,6 +6,44 @@
       "has": [
         {
           "type": "host",
+          "value": "uptaller.wisefull.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptaller.wisefull.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell/",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptaller.wisefull.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell",
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell/",
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "taller.wisefull.online"
         },
         {
