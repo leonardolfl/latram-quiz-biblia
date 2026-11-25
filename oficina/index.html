@@ -64,28 +64,6 @@
     </script>
     <!-- End Meta Pixel Code -->
 
-    <!-- InitiateCheckout Tracking -->
-    <script>
-      document.addEventListener("click", function(e) {
-        var target = e.target && e.target.closest ? e.target.closest("a, button") : null;
-        if (!target) return;
-        var text = (target.innerText || "").toUpperCase();
-        var href = target.getAttribute("href") || "";
-        if (href.includes("kashpay.com") || text.includes("ACCEDER AL PAQUETE COMPLETO")) {
-          try {
-            if (typeof window.fbq === "function") {
-              window.fbq("track", "InitiateCheckout", {
-                content_name: "Taller de Plantillas - Catálogo Digital",
-                content_type: "product",
-                currency: "USD",
-                value: 9.90
-              });
-            }
-          } catch(err) {}
-        }
-      }, true);
-    </script>
-
     <!-- Invisible Dynamic Currency Conversion -->
     <script>
       (function() {
