@@ -12,7 +12,37 @@
       "destination": "/upsell/index.html"
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptaller.wisefy.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
       "source": "/upsell",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptaller.wisefull.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptaller.wisefy.online"
+        }
+      ],
+      "destination": "/upsell/index.html"
+    },
+    {
+      "source": "/upsell/",
       "has": [
         {
           "type": "host",
@@ -26,7 +56,7 @@
       "has": [
         {
           "type": "host",
-          "value": "uptaller.wisefull.online"
+          "value": "uptaller.wisefy.online"
         }
       ],
       "destination": "/upsell/index.html"
@@ -55,7 +85,52 @@
       "destination": "/sales/oficina.html"
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
       "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/",
       "has": [
         {
           "type": "host",
@@ -74,7 +149,7 @@
       "has": [
         {
           "type": "host",
-          "value": "taller.wisefull.online"
+          "value": "taller.wisefy.online"
         },
         {
           "type": "query",
@@ -100,11 +175,36 @@
       "destination": "/sales/oficina.html"
     },
     {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
       "source": "/",
       "has": [
         {
           "type": "host",
           "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
         }
       ],
       "destination": "/sales/oficina-white.html"
@@ -120,11 +220,31 @@
       "destination": "/sales/oficina-white.html"
     },
     {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
       "source": "/oficina/",
       "has": [
         {
           "type": "host",
           "value": "taller.wisefull.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
         }
       ],
       "destination": "/sales/oficina-white.html"
@@ -140,6 +260,16 @@
       "destination": "/sales/oficina-white.html"
     },
     {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
       "source": "/white",
       "has": [
         {
@@ -150,11 +280,36 @@
       "destination": "/sales/oficina-white.html"
     },
     {
+      "source": "/white",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
       "source": "/",
       "has": [
         {
           "type": "host",
           "value": "oficina.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
         },
         {
           "type": "query",
@@ -180,11 +335,41 @@
       "destination": "/sales/oficina.html"
     },
     {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
       "source": "/oficina/",
       "has": [
         {
           "type": "host",
           "value": "oficina.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
         },
         {
           "type": "query",
@@ -205,11 +390,31 @@
       "destination": "/sales/oficina-white.html"
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
       "source": "/oficina",
       "has": [
         {
           "type": "host",
           "value": "oficina.wisefull.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
         }
       ],
       "destination": "/sales/oficina-white.html"
@@ -225,11 +430,36 @@
       "destination": "/sales/oficina-white.html"
     },
     {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oficina.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina-white.html"
+    },
+    {
       "source": "/",
       "has": [
         {
           "type": "host",
           "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
         },
         {
           "type": "query",
@@ -255,7 +485,52 @@
       "destination": "/ciganavisual/index.html"
     },
     {
+      "source": "/ciganavisual",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
       "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefull.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
       "has": [
         {
           "type": "host",
@@ -274,7 +549,7 @@
       "has": [
         {
           "type": "host",
-          "value": "cigana.wisefull.online"
+          "value": "cigana.wisefy.online"
         },
         {
           "type": "query",
@@ -295,11 +570,31 @@
       "destination": "/ciganavisual/white.html"
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
       "source": "/ciganavisual",
       "has": [
         {
           "type": "host",
           "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
         }
       ],
       "destination": "/ciganavisual/white.html"
@@ -315,11 +610,31 @@
       "destination": "/ciganavisual/white.html"
     },
     {
+      "source": "/ciganavisual/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
       "source": "/ciganavisual/index.html",
       "has": [
         {
           "type": "host",
           "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/ciganavisual/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
         }
       ],
       "destination": "/ciganavisual/white.html"
@@ -335,6 +650,16 @@
       "destination": "/ciganavisual/white.html"
     },
     {
+      "source": "/white",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
       "source": "/((?!assets/).*)",
       "has": [
         {
@@ -354,7 +679,32 @@
       "has": [
         {
           "type": "host",
+          "value": "cigana.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/ciganavisual/index.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
           "value": "cigana.wisefull.online"
+        }
+      ],
+      "destination": "/ciganavisual/white.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "cigana.wisefy.online"
         }
       ],
       "destination": "/ciganavisual/white.html"
@@ -370,11 +720,31 @@
       "destination": "/la-priere-sacree/index.html"
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "priere.wisefy.online"
+        }
+      ],
+      "destination": "/la-priere-sacree/index.html"
+    },
+    {
       "source": "/((?!assets/).*)",
       "has": [
         {
           "type": "host",
           "value": "priere.wisefull.online"
+        }
+      ],
+      "destination": "/la-priere-sacree/index.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "priere.wisefy.online"
         }
       ],
       "destination": "/la-priere-sacree/index.html"
