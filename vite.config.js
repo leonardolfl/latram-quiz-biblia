@@ -26,7 +26,7 @@ export default defineConfig({
             req.url = '/ciganavisual/white.html';
           }
           if (req.url === '/oficina' || req.url === '/oficina/') {
-            req.url = '/oficina/index.html';
+            req.url = '/sales/oficina.html';
           }
           if (req.url === '/oficina/white' || req.url === '/oficina/white.html') {
             req.url = '/oficina/white.html';
@@ -48,7 +48,7 @@ export default defineConfig({
         priere: resolve(__dirname, 'la-priere-sacree/index.html'),
         ciganavisual: resolve(__dirname, 'ciganavisual/index.html'),
         white: resolve(__dirname, 'ciganavisual/white.html'),
-        oficina: resolve(__dirname, 'oficina/index.html'),
+        oficina: resolve(__dirname, 'sales/oficina.html'),
         oficina_white: resolve(__dirname, 'oficina/white.html'),
         upsell: resolve(__dirname, 'upsell/index.html'),
       },

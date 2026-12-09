@@ -52,7 +52,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina",
@@ -67,7 +67,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina/",
@@ -82,7 +82,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina/index.html",
@@ -97,7 +97,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/",
@@ -162,7 +162,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina",
@@ -177,7 +177,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina/",
@@ -192,7 +192,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/",
@@ -388,7 +388,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina/",
@@ -399,7 +399,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina/index.html",
@@ -410,7 +410,7 @@
           "value": "no"
         }
       ],
-      "destination": "/oficina/index.html"
+      "destination": "/sales/oficina.html"
     },
     {
       "source": "/oficina",
