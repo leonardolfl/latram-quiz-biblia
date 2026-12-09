@@ -107,7 +107,7 @@
           "value": "taller.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina",
@@ -117,7 +117,7 @@
           "value": "taller.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/",
@@ -127,7 +127,7 @@
           "value": "taller.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/index.html",
@@ -137,7 +137,7 @@
           "value": "taller.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/white",
@@ -147,7 +147,7 @@
           "value": "taller.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/",
@@ -202,7 +202,7 @@
           "value": "oficina.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina",
@@ -212,7 +212,7 @@
           "value": "oficina.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/",
@@ -222,7 +222,7 @@
           "value": "oficina.wisefull.online"
         }
       ],
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/",
@@ -414,19 +414,19 @@
     },
     {
       "source": "/oficina",
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/",
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/index.html",
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/oficina/white",
-      "destination": "/oficina/white.html"
+      "destination": "/sales/oficina-white.html"
     },
     {
       "source": "/ciganavisual",
