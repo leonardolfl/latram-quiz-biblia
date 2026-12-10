@@ -8,7 +8,9 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/upsell/mockup-app-reformas-v6.webp" fetchpriority="high" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" /></noscript>
   
   <!-- Script Oficial de Upsell de KashPay -->
   <script src="https://checkout.kashpay.com/scripts/upsell-processor.js"></script>
@@ -137,7 +139,7 @@
     .mockup-container {
       margin: 30px auto;
       text-align: center;
-      max-width: 720px;
+      max-width: 500px;
       position: relative;
     }
     .mockup-img {
@@ -358,7 +360,7 @@
 
     <!-- 3D Mockup -->
     <div class="mockup-container">
-      <img src="/upsell/mockup-app-reformas.webp" alt="App Maestro Pro: Reformas, Eléctrica & Plomería 3D" class="mockup-img" loading="eager" />
+      <img src="/upsell/mockup-app-reformas-v6.webp" width="500" height="500" decoding="sync" fetchpriority="high" alt="App Maestro Pro: Reformas, Eléctrica & Plomería 3D" class="mockup-img" loading="eager" />
     </div>
 
     <!-- Features / Value Delivery Grid -->
@@ -480,32 +482,31 @@
         if (bEl) bEl.innerText = "SÍ, QUIERO MI ACCESO";
       }
 
-      fetch('https://ipapi.co/json/')
-        .then(res => res.json())
-        .then(data => {
-          var country = data.country_code;
-          var map = {
-            BR: "BRL", MX: "MXN", CO: "COP", CL: "CLP", AR: "ARS", PE: "PEN",
-            ES: "EUR", IT: "EUR", FR: "EUR", DE: "EUR", PT: "EUR"
-          };
-          var targetCurrency = map[country] || "USD";
-          updateDisplay(targetCurrency);
-        })
-        .catch(() => {
-          try {
-            var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-            if (tz.includes("Mexico")) updateDisplay("MXN");
-            else if (tz.includes("Bogota")) updateDisplay("COP");
-            else if (tz.includes("Santiago")) updateDisplay("CLP");
-            else if (tz.includes("Buenos_Aires")) updateDisplay("ARS");
-            else if (tz.includes("Lima")) updateDisplay("PEN");
-            else if (tz.includes("Sao_Paulo")) updateDisplay("BRL");
-            else if (tz.includes("Madrid")) updateDisplay("EUR");
-            else updateDisplay("USD");
-          } catch(e) {
-            updateDisplay("USD");
-          }
-        });
+      var tzMatched = false;
+      try {
+        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+        if (tz.includes("Mexico")) { updateDisplay("MXN"); tzMatched = true; }
+        else if (tz.includes("Bogota")) { updateDisplay("COP"); tzMatched = true; }
+        else if (tz.includes("Santiago")) { updateDisplay("CLP"); tzMatched = true; }
+        else if (tz.includes("Buenos_Aires")) { updateDisplay("ARS"); tzMatched = true; }
+        else if (tz.includes("Lima")) { updateDisplay("PEN"); tzMatched = true; }
+        else if (tz.includes("Sao_Paulo") || tz.includes("Brazil")) { updateDisplay("BRL"); tzMatched = true; }
+        else if (tz.includes("Madrid")) { updateDisplay("EUR"); tzMatched = true; }
+      } catch(e) {}
+
+      if (!tzMatched) {
+        fetch('https://ipapi.co/json/')
+          .then(res => res.json())
+          .then(data => {
+            var country = data.country_code;
+            var map = {
+              BR: "BRL", MX: "MXN", CO: "COP", CL: "CLP", AR: "ARS", PE: "PEN",
+              ES: "EUR", IT: "EUR", FR: "EUR", DE: "EUR", PT: "EUR"
+            };
+            updateDisplay(map[country] || "USD");
+          })
+          .catch(() => updateDisplay("USD"));
+      }
     })();
   </script>
 

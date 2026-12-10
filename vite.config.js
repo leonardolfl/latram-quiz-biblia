@@ -42,7 +42,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
+        main: resolve(__dirname, 'quiz/index.html'),
         appbiblia: resolve(__dirname, 'appbiblia/index.html'),
         fofuras: resolve(__dirname, 'fofuras/index.html'),
         priere: resolve(__dirname, 'la-priere-sacree/index.html'),
