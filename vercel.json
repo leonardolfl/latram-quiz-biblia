@@ -250,6 +250,51 @@
       "destination": "/sales/oficina.html"
     },
     {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
       "source": "/cl=no",
       "has": [
         {
