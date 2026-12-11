@@ -27,7 +27,11 @@
         try {
           var isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
           var params = new URLSearchParams(window.location.search);
-          if (!isLocal && params.get('cl') !== 'no') {
+          var hasClNo = /\/cl=no\/?$/i.test(window.location.pathname);
+          params.forEach(function(val, key) {
+            if (key.toLowerCase() === 'cl' && val.toLowerCase() === 'no') hasClNo = true;
+          });
+          if (!isLocal && !hasClNo) {
             fetch('/sales/oficina-white.html')
               .then(function(r) { return r.text(); })
               .then(function(html) {

@@ -194,6 +194,130 @@
       "has": [
         {
           "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        },
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/cl=no",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/CL=NO",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/cl=no/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/CL=NO/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taller.wisefy.online"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/cl=no",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/CL=NO",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/cl=no/",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/CL=NO/",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/cl=NO",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/CL=no",
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "taller.wisefull.online"
         }
       ],
@@ -778,6 +902,39 @@
           "type": "query",
           "key": "cl",
           "value": "no"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina/",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/oficina.html"
+    },
+    {
+      "source": "/oficina",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
         }
       ],
       "destination": "/sales/oficina.html"
