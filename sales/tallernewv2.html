@@ -241,6 +241,7 @@
         align-items: center;
         gap: 6px;
         margin-top: 10px;
+        min-height: 24px;
       }
       .carousel-dots button {
         width: 10px;
@@ -1389,22 +1390,18 @@
             track.appendChild(clone);
           });
 
-          // Warm up offscreen horizontal slides when carousel nears viewport (preserves Hero LCP)
+          // Warm up offscreen horizontal slides ONLY after window load (keeps Hero LCP priority 100%)
           function warmCarouselImages() {
             track.querySelectorAll('img[loading="lazy"]').forEach(function(img) {
               img.loading = 'eager';
             });
           }
-          if ('IntersectionObserver' in window) {
-            var io = new IntersectionObserver(function(entries) {
-              if (entries[0] && entries[0].isIntersecting) {
-                warmCarouselImages();
-                io.disconnect();
-              }
-            }, { rootMargin: '400px 0px' });
-            io.observe(track);
+          if (document.readyState === 'complete') {
+            setTimeout(warmCarouselImages, 350);
           } else {
-            warmCarouselImages();
+            window.addEventListener('load', function() {
+              setTimeout(warmCarouselImages, 350);
+            }, { once: true });
           }
 
           function measureSetWidth() {
