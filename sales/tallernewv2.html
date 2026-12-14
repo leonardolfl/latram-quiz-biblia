@@ -144,52 +144,20 @@
         line-height: 1.6;
       }
 
-      /* SECTION 2: HORIZONTAL CAROUSEL ("LO QUE VAS A RECIBIR" FROM OFICINA) */
+      /* SECTION 2: HORIZONTAL CAROUSEL ("LO QUE VAS A RECIBIR" IDÉNTICO AL ORIGINAL) */
       .carousel-sec {
         background: #ffffff;
-        padding: 40px 0 44px;
+        padding: 36px 0 48px;
         border-top: 1px solid var(--color-line);
         overflow: hidden;
         scroll-margin-top: 56px;
       }
-      .carousel-wrap { position: relative; width: 100%; }
-      .carousel-controls {
-        position: absolute;
-        inset-block: 0;
-        inset-inline: 8px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        pointer-events: none;
-        z-index: 10;
-      }
-      .carousel-btn {
-        pointer-events: auto;
-        width: 38px;
-        height: 38px;
-        border-radius: 999px;
-        border: 1px solid var(--color-line);
-        background: rgba(255, 255, 255, 0.94);
-        color: var(--color-guarantee);
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 18px;
-        font-weight: 900;
-        cursor: pointer;
-        touch-action: manipulation;
-        transition: background-color 0.15s ease, transform 0.15s ease;
-      }
-      .carousel-btn:hover { background: #ffffff; transform: scale(1.06); }
-      .carousel-btn:focus-visible, .carousel-dots button:focus-visible {
-        outline: 3px solid var(--color-action);
-        outline-offset: 2px;
-      }
+      @media (min-width: 768px) { .carousel-sec { padding: 64px 0 72px; } }
+      .carousel-wrap { position: relative; width: 100%; overflow: hidden; }
       .carousel-track {
         display: flex;
-        gap: 16px;
-        padding: 8px 16px 14px;
+        gap: 24px;
+        padding: 8px 12px 16px;
         overflow-x: auto;
         overscroll-behavior-x: contain;
         touch-action: pan-x pan-y;
@@ -200,18 +168,17 @@
       }
       .carousel-track::-webkit-scrollbar { display: none; }
       .carousel-track:active { cursor: grabbing; }
-      @media (min-width: 640px) { .carousel-track { gap: 22px; padding: 10px 24px 18px; } }
       .c-slide {
-        flex: 0 0 236px;
-        border-radius: 14px;
+        flex: 0 0 260px;
+        border-radius: 12px;
         overflow: hidden;
         background: #ffffff;
         border: 1px solid var(--color-line);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
         display: flex;
         flex-direction: column;
       }
-      @media (min-width: 640px) { .c-slide { flex: 0 0 278px; } }
+      @media (min-width: 768px) { .c-slide { flex: 0 0 300px; } }
       .c-img-box {
         width: 100%;
         aspect-ratio: 3 / 4;
@@ -225,55 +192,22 @@
         pointer-events: none;
       }
       .c-cap {
-        padding: 12px 14px;
-        min-height: 68px;
+        padding: 16px;
+        height: 80px;
         display: flex;
         align-items: center;
         justify-content: center;
         text-align: center;
         border-top: 1px solid var(--color-line);
-        font-size: 0.86rem;
-        font-weight: 700;
+        font-size: 0.875rem;
+        font-weight: 600;
         color: var(--color-text);
-        line-height: 1.3;
+        line-height: 1.25;
       }
-      @media (min-width: 640px) { .c-cap { font-size: 0.94rem; min-height: 74px; } }
-      .carousel-dots {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 6px;
-        margin-top: 10px;
-        min-height: 24px;
-      }
-      .carousel-dots button {
-        width: 10px;
-        height: 10px;
-        padding: 0;
-        border-radius: 999px;
-        border: 7px solid transparent;
-        background-clip: padding-box;
-        background-color: #cfc6b8;
-        cursor: pointer;
-        box-sizing: content-box;
-        touch-action: manipulation;
-        transition: background-color 0.2s ease, width 0.2s ease;
-      }
-      .carousel-dots button[aria-current="true"] {
-        background-color: var(--color-primary);
-        width: 24px;
-      }
-      .visually-hidden {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-      }
+      @media (min-width: 768px) { .c-cap { font-size: 1rem; } }
       .carousel-cta-wrap {
         max-width: 380px;
-        margin: 22px auto 0;
+        margin: 36px auto 0;
         padding-inline: 16px;
       }
 
@@ -871,11 +805,6 @@
       </div>
 
       <div class="carousel-wrap" id="tv2-carousel-wrap">
-        <div class="carousel-controls">
-          <button type="button" class="carousel-btn" id="c-prev" aria-label="Proyecto anterior">‹</button>
-          <button type="button" class="carousel-btn" id="c-next" aria-label="Siguiente proyecto">›</button>
-        </div>
-
         <div class="carousel-track" id="c-track" tabindex="0" role="group" aria-label="Proyectos del catálogo">
           <div class="c-slide" role="group" aria-roledescription="slide" aria-label="1 de 10" data-index="0">
             <div class="c-img-box"><img src="/images/carrossel-1-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="60 proyectos prácticos para equipar tu taller" draggable="false" /></div>
@@ -918,9 +847,6 @@
             <div class="c-cap">Plantilla ajustable para ensambles de caja y espiga</div>
           </div>
         </div>
-
-        <p class="visually-hidden" id="c-status" role="status" aria-live="polite"></p>
-        <nav class="carousel-dots" id="c-dots" aria-label="Elegir proyecto del catálogo"></nav>
       </div>
 
       <div class="carousel-cta-wrap">
@@ -1346,31 +1272,16 @@
       </div>
     </footer>
 
-    <!-- Horizontal Carousel ("Lo Que Vas a Recibir": auto-glide sideways + manual swipe + controls) -->
+    <!-- Horizontal Carousel ("Lo Que Vas a Recibir": auto-glide sideways + manual swipe like original oficina) -->
     <script>
       (function() {
         try {
           var track = document.getElementById('c-track');
-          var dotsNav = document.getElementById('c-dots');
-          var statusEl = document.getElementById('c-status');
-          var btnPrev = document.getElementById('c-prev');
-          var btnNext = document.getElementById('c-next');
           if (!track) return;
 
           var slides = Array.prototype.slice.call(track.querySelectorAll('.c-slide'));
           var total = slides.length;
           if (!total) return;
-
-          // Build accessible marker dots
-          var dotBtns = slides.map(function(_, idx) {
-            var b = document.createElement('button');
-            b.type = 'button';
-            b.setAttribute('aria-label', 'Ir al proyecto ' + (idx + 1) + ' de ' + total);
-            if (idx === 0) b.setAttribute('aria-current', 'true');
-            b.addEventListener('click', function() { goToSlide(idx, true); });
-            if (dotsNav) dotsNav.appendChild(b);
-            return b;
-          });
 
           // Clone set visually at end for seamless infinite auto-scroll (hidden from AT)
           var setWidth = 0;
@@ -1404,49 +1315,12 @@
           measureSetWidth();
           window.addEventListener('resize', measureSetWidth, { passive: true });
 
-          var currentIdx = 0;
           var pausedUntil = 0;
           var isDragging = false;
           var dragStartX = 0;
           var dragStartScroll = 0;
           var scrollAcc = 0;
           var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-          function setActiveDot(idx, announce) {
-            var wrapped = ((idx % total) + total) % total;
-            if (wrapped === currentIdx && !announce) return;
-            currentIdx = wrapped;
-            dotBtns.forEach(function(btn, i) {
-              if (i === wrapped) btn.setAttribute('aria-current', 'true');
-              else btn.removeAttribute('aria-current');
-            });
-            if (announce && statusEl) {
-              statusEl.textContent = 'Proyecto ' + (wrapped + 1) + ' de ' + total;
-            }
-          }
-
-          function goToSlide(idx, announce) {
-            pausedUntil = Date.now() + 3500;
-            var target = ((idx % total) + total) % total;
-            var slideEl = slides[target];
-            if (!slideEl) return;
-            var left = slideEl.offsetLeft - (track.clientWidth - slideEl.offsetWidth) / 2;
-            left = Math.max(0, left);
-            scrollAcc = left;
-            track.scrollTo({ left: left, behavior: reducedMotion ? 'auto' : 'smooth' });
-            setActiveDot(target, announce);
-          }
-
-          if (btnPrev) {
-            btnPrev.addEventListener('click', function() {
-              goToSlide(currentIdx - 1, true);
-            });
-          }
-          if (btnNext) {
-            btnNext.addEventListener('click', function() {
-              goToSlide(currentIdx + 1, true);
-            });
-          }
 
           // Native drag / swipe & pause-on-interact
           track.addEventListener('pointerdown', function(e) {
@@ -1455,37 +1329,21 @@
               dragStartX = e.clientX;
               dragStartScroll = track.scrollLeft;
             }
-            pausedUntil = Date.now() + 4000;
+            pausedUntil = Date.now() + 2500;
           });
           window.addEventListener('pointermove', function(e) {
             if (!isDragging) return;
             var dx = e.clientX - dragStartX;
             track.scrollLeft = dragStartScroll - dx;
             scrollAcc = track.scrollLeft;
-            pausedUntil = Date.now() + 4000;
+            pausedUntil = Date.now() + 2500;
           }, { passive: true });
           window.addEventListener('pointerup', function() { isDragging = false; }, { passive: true });
-          track.addEventListener('touchstart', function() { pausedUntil = Date.now() + 4000; }, { passive: true });
+          track.addEventListener('touchstart', function() { pausedUntil = Date.now() + 2500; }, { passive: true });
           track.addEventListener('mouseenter', function() { pausedUntil = Date.now() + 60000; });
-          track.addEventListener('mouseleave', function() { pausedUntil = Date.now() + 800; });
-          track.addEventListener('focusin', function() { pausedUntil = Date.now() + 60000; });
-          track.addEventListener('focusout', function() { pausedUntil = Date.now() + 1200; });
+          track.addEventListener('mouseleave', function() { pausedUntil = Date.now() + 500; });
 
-          // rAF scroll marker sync
-          var syncPending = false;
-          track.addEventListener('scroll', function() {
-            if (syncPending) return;
-            syncPending = true;
-            requestAnimationFrame(function() {
-              syncPending = false;
-              var center = track.scrollLeft + track.clientWidth / 2;
-              var stepW = setWidth ? (setWidth / total) : 260;
-              var approx = Math.round(((center - stepW / 2) % (setWidth || stepW * total)) / stepW);
-              setActiveDot(approx, false);
-            });
-          }, { passive: true });
-
-          // Continuous smooth sideways glide (~58 px/s, matching original taller)
+          // Continuous smooth sideways glide (~60 px/s, matching original oficina)
           if (!reducedMotion) {
             var lastTs = 0;
             scrollAcc = track.scrollLeft;
@@ -1497,7 +1355,7 @@
                 if (Math.abs(track.scrollLeft - scrollAcc) > 3) {
                   scrollAcc = track.scrollLeft;
                 }
-                scrollAcc += dt * 0.058;
+                scrollAcc += dt * 0.06;
                 if (scrollAcc >= setWidth) scrollAcc -= setWidth;
                 track.scrollLeft = scrollAcc;
               }
