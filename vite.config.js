@@ -31,6 +31,12 @@ export default defineConfig({
           if (req.url === '/oficina/white' || req.url === '/oficina/white.html') {
             req.url = '/sales/oficina-white.html';
           }
+          if (req.url === '/tallernew' || req.url === '/tallernew/') {
+            req.url = '/sales/tallernew.html';
+          }
+          if (req.url === '/tallernew/white' || req.url === '/tallernew/white.html') {
+            req.url = '/sales/tallernew-white.html';
+          }
           if (req.url === '/upsell' || req.url === '/upsell/') {
             req.url = '/upsell/index.html';
           }
@@ -50,6 +56,8 @@ export default defineConfig({
         white: resolve(__dirname, 'ciganavisual/white.html'),
         oficina: resolve(__dirname, 'sales/oficina.html'),
         oficina_white: resolve(__dirname, 'sales/oficina-white.html'),
+        tallernew: resolve(__dirname, 'sales/tallernew.html'),
+        tallernew_white: resolve(__dirname, 'sales/tallernew-white.html'),
         upsell: resolve(__dirname, 'upsell/index.html'),
       },
     },
