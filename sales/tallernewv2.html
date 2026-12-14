@@ -600,7 +600,18 @@
       }
       .bonus-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
       .bonus-name { font-size: 0.92rem; font-weight: 800; color: var(--color-text); margin-bottom: 4px; }
-      .bonus-desc { font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.4; }
+      .bonus-desc { font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.4; flex: 1; margin-bottom: 8px; }
+      .bonus-free-badge {
+        display: inline-block;
+        align-self: flex-start;
+        background: rgba(36, 84, 61, 0.1);
+        border: 1px solid rgba(36, 84, 61, 0.25);
+        color: var(--color-primary);
+        border-radius: 999px;
+        padding: 3px 9px;
+        font-size: 11px;
+        font-weight: 800;
+      }
       .bonus-total-box { text-align: center; margin-top: 26px; }
       .bonus-total-p { font-size: 1.1rem; font-weight: 700; color: var(--color-text); }
       .bonus-total-free { font-size: 1.45rem; font-weight: 900; color: var(--color-action); margin-top: 4px; }
@@ -1034,7 +1045,7 @@
                 <div class="rev-author">Roberto G. — Bogotá, Colombia</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Roberto G. con plano técnico impreso junto al trineo para sierra de banco terminado" />
+                <img src="/images/tallernew-rev-2-v3.webp" width="420" height="420" loading="lazy" decoding="async" alt="Roberto G. con plano técnico impreso junto al trineo para sierra de banco terminado" />
               </div>
             </div>
           </div>
@@ -1051,7 +1062,7 @@
                 <div class="rev-author">Diego M. — Madrid, España</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-3-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Diego M. mostrando marco a 45 grados impecable junto a su mesa de taladro y celular" />
+                <img src="/images/tallernew-rev-3-v3.webp" width="420" height="420" loading="lazy" decoding="async" alt="Diego M. mostrando marco a 45 grados impecable junto a su mesa de taladro y celular" />
               </div>
             </div>
           </div>
@@ -1085,7 +1096,7 @@
                 <div class="rev-author">Eduardo V. — Buenos Aires, Argentina</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-5-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Eduardo V. con carpeta de planos impresos y plantilla de tarugos terminada" />
+                <img src="/images/tallernew-rev-5-v3.webp" width="420" height="420" loading="lazy" decoding="async" alt="Eduardo V. con carpeta de planos impresos y plantilla de tarugos terminada" />
               </div>
             </div>
           </div>
@@ -1148,75 +1159,56 @@
       </div>
     </section>
 
-    <!-- 6. CON TU COMPRA HOY RECIBES 6 BONOS EXCLUSIVOS (ESTILO CLARO ORIGINAL) -->
+    <!-- 6. CON TU COMPRA HOY TAMBIÉN RECIBES 6 BONOS EXCLUSIVOS (COPY EXACTA TALLERNEW EN PALETA ORIGINAL) -->
     <section class="bonus-sec">
       <div class="wrap">
         <div class="sec-head">
           <span class="bonus-kicker">Exclusivo del paquete completo</span>
-          <h2 class="sec-title">🎁 Con tu compra hoy recibes 6 Bonos Exclusivos</h2>
-          <p class="sec-sub">Guías digitales complementarias liberadas sin costo adicional</p>
+          <h2 class="sec-title">🎁 Con tu compra hoy también recibes 6 Bonos Exclusivos:</h2>
           <div class="sec-bar"></div>
         </div>
 
         <div class="bonus-grid">
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 15</span>
-              <span class="b-off">GRATIS</span>
-            </div>
             <img src="/images/bonus-1-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 1 Proyectos Rentables" />
             <h3 class="bonus-name">1. Proyectos Rentables</h3>
-            <p class="bonus-desc">Aprende a elegir piezas de alta demanda, calcular costos y vender con buen margen.</p>
+            <p class="bonus-desc">Piezas fáciles de vender con alta demanda y cálculo exacto de margen.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 15</span>)</span>
           </div>
 
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 12</span>
-              <span class="b-off">GRATIS</span>
-            </div>
             <img src="/images/bonus-2-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 2 Guía de Fresas" />
             <h3 class="bonus-name">2. Guía de Fresas</h3>
-            <p class="bonus-desc">Conoce los tipos de fresas y aplicaciones exactas en fresadora/tupía para cortes limpios.</p>
+            <p class="bonus-desc">Qué fresa usar en cada corte de tu router para acabados sin astillas.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 12</span>)</span>
           </div>
 
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 15</span>
-              <span class="b-off">GRATIS</span>
-            </div>
-            <img src="/images/bonus-3-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 3 Guía de Ensambles con Tarugos" />
+            <img src="/images/bonus-3-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 3 Ensambles con Tarugos" />
             <h3 class="bonus-name">3. Ensambles con Tarugos</h3>
-            <p class="bonus-desc">Alinea perforaciones precisas y logra uniones ocultas sumamente firmes.</p>
+            <p class="bonus-desc">Alinea perforaciones al milímetro y consigue uniones ocultas firmes.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 15</span>)</span>
           </div>
 
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 18</span>
-              <span class="b-off">GRATIS</span>
-            </div>
-            <img src="/images/bonus-4-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 4 Guía de Materiales y Accesorios" />
+            <img src="/images/bonus-4-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 4 Materiales y Accesorios" />
             <h3 class="bonus-name">4. Materiales y Accesorios</h3>
-            <p class="bonus-desc">Tornillos, perillas de ajuste y rieles T-Track ideales para construir tus dispositivos.</p>
+            <p class="bonus-desc">Guía práctica de tornillos, perillas, rieles T-Track y herrajes clave.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 18</span>)</span>
           </div>
 
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 12</span>
-              <span class="b-off">GRATIS</span>
-            </div>
             <img src="/images/bonus-5-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 5 Operación Segura" />
             <h3 class="bonus-name">5. Operación Segura</h3>
-            <p class="bonus-desc">Domina el sentido correcto de corte y trabaja con empujadores y total seguridad.</p>
+            <p class="bonus-desc">Sentido correcto de avance, empujadores y protección en cada máquina.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 12</span>)</span>
           </div>
 
           <div class="bonus-card">
-            <div class="bonus-price-pill">
-              <span class="curr-bonus-i line-through">US$ 10</span>
-              <span class="b-off">GRATIS</span>
-            </div>
-            <img src="/images/bonus-6-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 6 Guía de Ajustes y Calibración" />
+            <img src="/images/bonus-6-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 6 Ajustes y Calibración" />
             <h3 class="bonus-name">6. Ajustes y Calibración</h3>
-            <p class="bonus-desc">Ajusta escuadras a 90° exactos y calibra tus máquinas antes de cada corte.</p>
+            <p class="bonus-desc">Calibra escuadras a 90°, discos y guías paralelas en pocos minutos.</p>
+            <span class="bonus-free-badge">GRATIS (<span class="curr-bonus-i line-through">US$ 10</span>)</span>
           </div>
         </div>
 
@@ -1226,7 +1218,8 @@
         </div>
 
         <div class="comm-strip">
-          🛠️ Más de 6.000 carpinteros y aficionados ya equiparon su taller con este catálogo paso a paso.
+          <div style="font-size:0.78rem;letter-spacing:0.06em;color:var(--color-secondary);font-weight:800;text-transform:uppercase;margin-bottom:4px;">TRABAJA CON PRECISIÓN, SIN ERRORES NI DESPERDICIOS</div>
+          <div>Más de 6.000 carpinteros y aficionados ya equiparon su taller con estas plantillas paso a paso.</div>
         </div>
       </div>
     </section>
@@ -1235,16 +1228,16 @@
     <section class="recap-sec">
       <div class="wrap-md">
         <div class="sec-head" style="margin-bottom:20px;">
-          <h2 class="sec-title">Recapitulando todo lo que vas a recibir</h2>
+          <h2 class="sec-title">Recapitulando lo que vas a recibir hoy...</h2>
           <div class="sec-bar"></div>
         </div>
 
         <div class="recap-list">
           <div class="recap-item">📐 <strong>+60 proyectos completos</strong> de plantillas y dispositivos en madera con medidas en milímetros.</div>
-          <div class="recap-item">📱 <strong>Formato 100% digital en PDF de alta resolución</strong> para ver en celular, tablet o imprimir en papel.</div>
-          <div class="recap-item">🛠️ <strong>Listas de corte, materiales y paso a paso</strong> pensados para armar con retazos económicos.</div>
-          <div class="recap-item">🎁 <strong>Los 6 Bonos Exclusivos en PDF</strong> de regalo (Proyectos Rentables, Fresas, Tarugos, Materiales, Seguridad y Calibración).</div>
-          <div class="recap-item">⚡ <strong>Envío inmediato al correo</strong> tras el pago, con acceso vitalicio y cero mensualidades.</div>
+          <div class="recap-item">📱 <strong>Catálogo digital en PDF de alta resolución</strong> listo para consultar en celular, tablet o imprimir.</div>
+          <div class="recap-item">🛠️ <strong>Listas de corte, materiales y paso a paso</strong> para construir con retazos económicos.</div>
+          <div class="recap-item">🎁 <strong>6 Bonos Exclusivos</strong> de carpintería, fresas, tarugos, seguridad y calibración (valorados en <strong class="curr-bonus-total">US$ 82,00</strong>).</div>
+          <div class="recap-item">⚡ <strong>Envío inmediato al correo</strong> tras el pago, con acceso de por vida y sin mensualidades.</div>
         </div>
 
         <div class="repeat-offer" id="oferta-2">
