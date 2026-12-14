@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller de Plantillas | +60 Proyectos de Plantillas y Guías de Madera</title>
+    <meta name="description" content="+60 proyectos de plantillas y dispositivos de madera para equipar tu taller y sacar el máximo provecho de tus herramientas. Planos técnicos con medidas acotadas en milímetros, listas de materiales y paso a paso de fabricación." />
+
+    <!-- Preconnects de fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Preload imediato do Hero (LCP) -->
+    <link rel="preload" as="image" href="/images/hero-v6.webp" fetchpriority="high" />
+
+    <!-- CSS crítico inlinado (Paleta Original Taller: Ivory / Sand / Forest Green / Terracotta) -->
+    <style>
+      :root {
+        --color-primary: #24543d;
+        --color-secondary: #e8d5b7;
+        --color-action: #a94712;
+        --color-action-hover: #88380e;
+        --color-ivory: #faf7f2;
+        --color-sand: #f0e8dc;
+        --color-guarantee: #142a20;
+        --color-text: #242824;
+        --color-text-muted: #585b53;
+        --color-line: #ddd5c9;
+      }
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background-color: var(--color-ivory);
+        color: var(--color-text);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      img { display: block; max-width: 100%; height: auto; }
+      .line-through { text-decoration: line-through; }
+
+      /* Sticky top bar exact original style */
+      .sticky-bar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        width: 100%;
+        background-color: var(--color-guarantee);
+        color: #ffffff;
+        padding: 8px 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 11px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      @media (min-width: 640px) { .sticky-bar { font-size: 14px; gap: 12px; } }
+      .sticky-date { color: var(--color-secondary); font-weight: 800; }
+      .timer-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 9999px;
+        padding: 4px 10px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .wrap { max-width: 960px; margin: 0 auto; padding-inline: 16px; }
+      .wrap-md { max-width: 720px; margin: 0 auto; padding-inline: 16px; }
+      .wrap-sm { max-width: 520px; margin: 0 auto; padding-inline: 16px; }
+      .sec-bar { width: 96px; height: 6px; background: var(--color-primary); margin: 12px auto 0; border-radius: 999px; }
+
+      /* BUTTONS (Exact Original Terracotta + Pulse) */
+      @keyframes ctaPulse {
+        0%, 100% { transform: scale(1); box-shadow: 0 0 14px rgba(169, 71, 18, 0.45), 0 0 28px rgba(169, 71, 18, 0.25); }
+        50% { transform: scale(1.03); box-shadow: 0 0 24px rgba(169, 71, 18, 0.8), 0 0 42px rgba(169, 71, 18, 0.45); }
+      }
+      .btn-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 8px;
+        background-color: var(--color-action);
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 800;
+        border-radius: 10px;
+        padding: 15px 24px;
+        font-size: 1rem;
+        line-height: 1.25;
+        width: 100%;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+      }
+      @media (min-width: 640px) { .btn-cta { font-size: 1.125rem; padding: 17px 32px; } }
+      .btn-cta:hover { background-color: var(--color-action-hover); }
+      .cta-pulse { animation: ctaPulse 1.8s ease-in-out infinite; will-change: transform; }
+
+      /* SECTION 1: ORIGINAL HERO */
+      .hero-sec {
+        background: var(--color-ivory);
+        padding: 24px 16px 44px;
+        text-align: center;
+      }
+      @media (min-width: 640px) { .hero-sec { padding: 40px 24px 64px; } }
+      .hero-h1 {
+        max-width: 896px;
+        margin: 0 auto 14px;
+        text-transform: uppercase;
+        font-size: clamp(1.2rem, 4.4vw, 3.1rem);
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.025em;
+        color: var(--color-text);
+      }
+      .hero-h1 .hl { color: var(--color-primary); }
+      .hero-img-box {
+        max-width: 672px;
+        margin: 0 auto 24px;
+      }
+      .hero-img-box img {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      }
+      .hero-sub {
+        max-width: 672px;
+        margin: 0 auto 22px;
+        font-size: clamp(0.9rem, 2.5vw, 1.125rem);
+        color: var(--color-text-muted);
+        font-weight: 500;
+        line-height: 1.6;
+      }
+      .hero-btn-wrap { max-width: 400px; margin: 0 auto; }
+
+      /* SECTION 2: WHAT YOU WILL FIND (CATEGORÍAS VERTICALES NO ESTILO ORIGINAL) */
+      .cat-sec {
+        background: #ffffff;
+        padding: 44px 0;
+        scroll-margin-top: 56px;
+      }
+      .sec-head { text-align: center; margin-bottom: 28px; }
+      .sec-title {
+        font-size: clamp(1.35rem, 4vw, 2.35rem);
+        font-weight: 800;
+        color: var(--color-text);
+        line-height: 1.2;
+      }
+      .sec-sub {
+        margin-top: 8px;
+        font-size: 0.95rem;
+        color: var(--color-text-muted);
+        font-weight: 500;
+      }
+      .cat-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      @media (min-width: 680px) {
+        .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+      }
+      .cat-card {
+        background: var(--color-ivory);
+        border: 1px solid var(--color-line);
+        border-radius: 16px;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: 112px 1fr;
+        gap: 14px;
+        align-items: center;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      }
+      @media (min-width: 480px) { .cat-card { grid-template-columns: 140px 1fr; padding: 18px; } }
+      .cat-card img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 2px solid var(--color-primary);
+      }
+      .cat-tag {
+        display: inline-block;
+        background: rgba(36, 84, 61, 0.1);
+        color: var(--color-primary);
+        font-size: 11px;
+        font-weight: 800;
+        padding: 2px 9px;
+        border-radius: 999px;
+        margin-bottom: 5px;
+      }
+      .cat-name { font-size: 1.05rem; font-weight: 800; color: var(--color-text); line-height: 1.25; margin-bottom: 5px; }
+      .cat-desc { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.45; }
+
+      /* SECTION 3: ESTAS PLANTILLAS SON PARA TI SI... (IVORY + BORDER LINE) */
+      .qual-sec {
+        background: var(--color-ivory);
+        padding: 40px 0;
+        border-top: 1px solid var(--color-line);
+      }
+      .qual-box {
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        border-radius: 18px;
+        padding: 22px 18px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      }
+      .qual-list { list-style: none; display: flex; flex-direction: column; gap: 13px; margin-bottom: 20px; }
+      .qual-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 0.94rem;
+        color: var(--color-text);
+        line-height: 1.45;
+      }
+      .q-chk {
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        border-radius: 6px;
+        background: var(--color-primary);
+        color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        font-weight: 900;
+        margin-top: 2px;
+      }
+      .pills-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        padding-top: 14px;
+        border-top: 1px solid var(--color-line);
+      }
+      .q-pill {
+        background: var(--color-sand);
+        color: var(--color-primary);
+        border: 1px solid var(--color-line);
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      /* SECTION 4: SOCIAL PROOF WITH NEW AVATARS BEFORE PRICE (BG SAND ORIGINAL) */
+      .rev-sec {
+        background: var(--color-sand);
+        padding: 44px 0;
+      }
+      .rev-stars-head { color: #d97706; font-size: 1.2rem; letter-spacing: 2px; margin-bottom: 4px; }
+      .rev-list { display: flex; flex-direction: column; gap: 18px; }
+      .rev-card {
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        border-radius: 16px;
+        padding: 18px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+      }
+      @media (min-width: 600px) {
+        .rev-card-inner { display: grid; grid-template-columns: 1fr 220px; gap: 18px; align-items: center; }
+      }
+      .rev-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+      .rev-stars { color: #d97706; font-size: 0.95rem; }
+      .rev-verified {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--color-primary);
+        background: rgba(36, 84, 61, 0.1);
+        padding: 3px 9px;
+        border-radius: 999px;
+      }
+      .rev-title { font-size: 1rem; font-weight: 800; color: var(--color-text); margin-bottom: 6px; }
+      .rev-text { font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.5; margin-bottom: 10px; }
+      .rev-author { font-size: 12px; font-weight: 700; color: var(--color-primary); margin-bottom: 10px; }
+      .rev-photo {
+        max-width: 280px;
+        margin: 0 auto;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 2px solid var(--color-line);
+      }
+      .rev-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+
+      /* SECTION 5: SPECIAL OFFER CARD #1 (BORDER-4 BORDER-PRIMARY ORIGINAL + DIGITAL LINE ITEMS) */
+      .offer-sec {
+        background: #ffffff;
+        padding: 46px 0;
+        scroll-margin-top: 56px;
+      }
+      .viewers-wrap { text-align: center; margin-bottom: 16px; }
+      .viewers-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--color-text);
+        background: var(--color-ivory);
+        border: 1px solid var(--color-line);
+        padding: 5px 13px;
+        border-radius: 999px;
+      }
+      .dot-live {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #dc2626;
+        animation: liveBlink 1.5s infinite;
+      }
+      @keyframes liveBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .offer-card {
+        max-width: 460px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 4px solid var(--color-primary);
+        border-radius: 18px;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        box-shadow: 0 20px 35px -5px rgba(36, 84, 61, 0.22);
+      }
+      .offer-badge-corner {
+        position: absolute;
+        top: 0;
+        right: 0;
+        background: var(--color-primary);
+        color: #ffffff;
+        padding: 5px 12px;
+        font-size: 12px;
+        font-weight: 800;
+        border-bottom-left-radius: 10px;
+      }
+      .offer-inner { padding: 38px 22px 26px; }
+      .offer-h3 { font-size: 1.45rem; font-weight: 900; color: var(--color-primary); margin-bottom: 10px; }
+      .offer-mini-img { max-width: 310px; margin: 0 auto 10px; }
+      .offer-old { font-size: 0.9rem; color: var(--color-text-muted); opacity: 0.78; }
+      .offer-today { font-size: 0.85rem; font-weight: 800; color: var(--color-action); text-transform: uppercase; margin-top: 2px; }
+      .offer-price {
+        font-size: clamp(2.4rem, 8vw, 3.2rem);
+        font-weight: 900;
+        color: var(--color-action);
+        line-height: 1.08;
+        margin: 4px 0 4px;
+      }
+      .offer-price .curr-suf { font-size: 0.45em; vertical-align: middle; margin-left: 3px; }
+      .offer-pay-sub { font-size: 12px; color: var(--color-text-muted); margin-bottom: 10px; }
+      .offer-count-pill {
+        display: inline-block;
+        background: rgba(36, 84, 61, 0.1);
+        color: var(--color-primary);
+        font-size: 12px;
+        font-weight: 700;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 18px;
+      }
+      .offer-list {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        margin-bottom: 22px;
+      }
+      .offer-list-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--color-text);
+        line-height: 1.38;
+      }
+      .o-chk { color: var(--color-primary); font-weight: 900; flex-shrink: 0; margin-top: 1px; }
+      .cta-subnote { font-size: 12px; color: var(--color-text-muted); margin-top: 10px; }
+
+      /* SECTION 6: 6 BONUS GRID IN IVORY ORIGINAL LOOK */
+      .bonus-sec {
+        background: var(--color-ivory);
+        padding: 46px 0;
+        border-top: 1px solid var(--color-line);
+      }
+      .bonus-kicker {
+        display: inline-block;
+        background: rgba(36, 84, 61, 0.1);
+        color: var(--color-primary);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+      }
+      .bonus-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      @media (min-width: 680px) {
+        .bonus-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+      }
+      .bonus-card {
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        border-radius: 14px;
+        padding: 12px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+      }
+      .bonus-price-pill {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        background: rgba(255, 255, 255, 0.95);
+        border: 1px solid var(--color-line);
+        border-radius: 999px;
+        padding: 2px 7px;
+        font-size: 10px;
+        font-weight: 800;
+        display: inline-flex;
+        gap: 4px;
+        align-items: center;
+      }
+      .bonus-price-pill .b-off {
+        background: var(--color-action);
+        color: #ffffff;
+        border-radius: 999px;
+        padding: 1px 5px;
+      }
+      .bonus-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
+      .bonus-name { font-size: 0.92rem; font-weight: 800; color: var(--color-text); margin-bottom: 4px; }
+      .bonus-desc { font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.4; }
+      .bonus-total-box { text-align: center; margin-top: 26px; }
+      .bonus-total-p { font-size: 1.1rem; font-weight: 700; color: var(--color-text); }
+      .bonus-total-free { font-size: 1.45rem; font-weight: 900; color: var(--color-action); margin-top: 4px; }
+      .comm-strip {
+        margin-top: 18px;
+        background: var(--color-primary);
+        color: #ffffff;
+        border-radius: 14px;
+        padding: 16px;
+        text-align: center;
+        font-size: 0.95rem;
+        font-weight: 700;
+      }
+
+      /* SECTION 7: RECAP + REPEAT LIMITED-TIME OFFER #2 */
+      .recap-sec {
+        background: var(--color-sand);
+        padding: 42px 0;
+      }
+      .recap-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+      .recap-item {
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        border-left: 4px solid var(--color-primary);
+        border-radius: 10px;
+        padding: 13px 15px;
+        font-size: 0.92rem;
+        color: var(--color-text);
+        font-weight: 500;
+      }
+      .repeat-offer {
+        background: #ffffff;
+        border: 2px solid var(--color-primary);
+        border-radius: 18px;
+        padding: 26px 20px;
+        text-align: center;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+      }
+
+      /* SECTION 8: AUTHOR JOAQUIM MEDEIROS ORIGINAL LOOK */
+      .author-sec {
+        background: #ffffff;
+        padding: 46px 0;
+        border-top: 1px solid var(--color-line);
+      }
+      .author-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      @media (min-width: 720px) {
+        .author-grid { flex-direction: row; align-items: center; gap: 36px; text-align: left; }
+      }
+      .author-avatar {
+        width: 176px;
+        height: 176px;
+        flex-shrink: 0;
+        border-radius: 999px;
+        border: 4px solid var(--color-primary);
+        padding: 5px;
+        background: var(--color-ivory);
+        overflow: hidden;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+      }
+      .author-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 999px; }
+      .author-info { text-align: center; }
+      @media (min-width: 720px) { .author-info { text-align: left; } }
+      .author-name { font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; color: var(--color-text); margin-bottom: 6px; }
+      .author-role { font-size: 0.98rem; font-weight: 700; color: var(--color-primary); margin-bottom: 14px; line-height: 1.4; }
+      .author-bio { font-size: 0.94rem; color: var(--color-text-muted); line-height: 1.65; }
+
+      /* SECTION 9: FAQ ACCORDION (NATIVE DETAILS) */
+      .faq-sec {
+        background: var(--color-ivory);
+        padding: 46px 0;
+      }
+      .faq-list { display: flex; flex-direction: column; gap: 12px; }
+      details.faq-item {
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      }
+      details.faq-item > summary {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 16px 20px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        color: var(--color-text);
+        cursor: pointer;
+      }
+      details.faq-item > summary::-webkit-details-marker { display: none; }
+      details.faq-item > summary::after {
+        content: "";
+        width: 9px;
+        height: 9px;
+        flex-shrink: 0;
+        border-right: 2px solid var(--color-text-muted);
+        border-bottom: 2px solid var(--color-text-muted);
+        transform: rotate(45deg);
+        transition: transform 0.2s ease;
+      }
+      details.faq-item[open] > summary::after { transform: rotate(-135deg); }
+      @supports (interpolate-size: allow-keywords) {
+        details.faq-item::details-content {
+          interpolate-size: allow-keywords;
+          overflow: clip;
+          contain: layout;
+          transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out allow-discrete;
+        }
+        details.faq-item:not([open])::details-content { block-size: 0; }
+      }
+      .faq-ans {
+        padding: 12px 20px 18px;
+        font-size: 0.92rem;
+        color: var(--color-text-muted);
+        line-height: 1.6;
+        border-top: 1px solid rgba(221, 213, 201, 0.55);
+      }
+
+      /* SECTION 10: GUARANTEE + FOOTER ORIGINAL */
+      .guar-sec {
+        background: var(--color-guarantee);
+        color: #ffffff;
+        padding: 46px 0;
+      }
+      .guar-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        text-align: center;
+      }
+      @media (min-width: 720px) {
+        .guar-grid { flex-direction: row; text-align: left; gap: 36px; }
+      }
+      .guar-seal {
+        width: 180px;
+        height: 180px;
+        flex-shrink: 0;
+        border-radius: 999px;
+        overflow: hidden;
+        border: 4px solid var(--color-secondary);
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
+      }
+      .guar-seal img { width: 100%; height: 100%; object-fit: cover; }
+      .guar-h2 { font-size: clamp(1.35rem, 4vw, 2.3rem); font-weight: 800; margin-bottom: 12px; }
+      .guar-p { font-size: 0.96rem; color: #e6e1d6; line-height: 1.65; }
+
+      footer {
+        background: #ffffff;
+        padding: 32px 16px;
+        border-top: 1px solid var(--color-line);
+        text-align: center;
+      }
+      footer p { font-size: 13px; color: var(--color-text-muted); font-weight: 500; }
+      footer .f-sub { font-size: 11.5px; opacity: 0.72; margin-top: 6px; }
+    </style>
+
+    <!-- Google Fonts assíncrono -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" /></noscript>
+
+    <!-- Cloaker + Pixels Meta + UTMify Gated (APENAS com cl=no / CL=NO ou localhost) -->
+    <script>
+      (function() {
+        try {
+          var isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+          var params = new URLSearchParams(window.location.search);
+          var hasClNo = /\/cl=no\/?$/i.test(window.location.pathname);
+          params.forEach(function(val, key) {
+            if (key.toLowerCase() === 'cl' && val.toLowerCase() === 'no') hasClNo = true;
+          });
+          if (!isLocal && !hasClNo) {
+            fetch('/sales/tallernewv2-white.html')
+              .then(function(r) { return r.text(); })
+              .then(function(html) {
+                document.open();
+                document.write(html);
+                document.close();
+              });
+            return;
+          }
+
+          ['https://connect.facebook.net', 'https://www.facebook.com', 'https://cdn.utmify.com.br'].forEach(function(origin) {
+            var l = document.createElement('link');
+            l.rel = 'preconnect';
+            l.href = origin;
+            l.crossOrigin = 'anonymous';
+            document.head.appendChild(l);
+          });
+
+          var utmS = document.createElement('script');
+          utmS.async = true;
+          utmS.defer = true;
+          utmS.setAttribute('data-utmify-prevent-subids', '');
+          utmS.setAttribute('data-utmify-prevent-xcod-sck', '');
+          utmS.src = 'https://cdn.utmify.com.br/scripts/utms/latest.js';
+          document.head.appendChild(utmS);
+
+          !function(f,b,e,v,n,t,s)
+          {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+          if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+          n.queue=[];t=b.createElement(e);t.async=!0;
+          t.src=v;s=b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t,s)}(window, document,'script',
+          'https://connect.facebook.net/en_US/fbevents.js');
+          fbq('init', '1682617783653396');
+          fbq('init', '1777132930322299');
+          fbq('init', '1118657874503710');
+          fbq('init', '1690241769428658');
+          fbq('track', 'PageView');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- 1. STICKY BAR ORIGINAL -->
+    <div class="sticky-bar">
+      <span>Oferta por tiempo limitado termina hoy <span class="sticky-date" id="bar-date">--/--</span></span>
+      <span class="timer-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg>
+        <span id="bar-timer">23:59:59</span>
+      </span>
+    </div>
+
+    <!-- 2. HERO ORIGINAL TALLER -->
+    <section class="hero-sec">
+      <h1 class="hero-h1">
+        <span class="hl">+60 proyectos de plantillas y dispositivos de madera</span> para equipar tu taller y <span class="hl">sacar el máximo provecho de tus herramientas.</span>
+      </h1>
+      <div class="hero-img-box">
+        <img src="/images/hero-v6.webp" width="500" height="373" decoding="sync" fetchpriority="high" alt="Catálogo digital Taller de Plantillas con +60 proyectos de guías, plantillas y dispositivos de madera" />
+      </div>
+      <p class="hero-sub">
+        Accede a planos técnicos con medidas acotadas en milímetros, listas de materiales y el paso a paso de fabricación para construir tus propios accesorios en tu taller.
+      </p>
+      <div class="hero-btn-wrap">
+        <button type="button" class="btn-cta cta-pulse" onclick="document.getElementById('que-vas-encontrar').scrollIntoView({behavior:'smooth'});">
+          VER LOS PROYECTOS AHORA
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. QUÉ VAS A ENCONTRAR + PARA TI SI... (ESTILO CLARO ORIGINAL) -->
+    <section class="cat-sec" id="que-vas-encontrar">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Lo que vas a recibir y encontrar dentro</h2>
+          <p class="sec-sub">+60 proyectos organizados por herramienta y listos para construir en casa</p>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="cat-grid">
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-1.webp" width="360" height="360" loading="lazy" decoding="async" alt="Plantillas para router y tupía en madera" />
+            <div>
+              <span class="cat-tag">+18 PROYECTOS</span>
+              <h3 class="cat-name">Plantillas para Router y Tupía</h3>
+              <p class="cat-desc">Trineos para aplanar tableros, compás circular perfecto, rebajes, ranuras y cajas de espiga sin astillas.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-2.webp" width="360" height="360" loading="lazy" decoding="async" alt="Guías de corte recto y trineos de sierra" />
+            <div>
+              <span class="cat-tag">+16 PROYECTOS</span>
+              <h3 class="cat-name">Guías para Sierra Circular y Mesa</h3>
+              <p class="cat-desc">Trineos de corte transversal a 90° exactos, guías de 45°, regla recta y topes de repetición precisos.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-3.webp" width="360" height="360" loading="lazy" decoding="async" alt="Dispositivos para taladro y ensambles con tarugos" />
+            <div>
+              <span class="cat-tag">+14 PROYECTOS</span>
+              <h3 class="cat-name">Dispositivos de Taladro y Tarugos</h3>
+              <p class="cat-desc">Mesas de taladro con rieles T-Track, guías centradoras para tarugos y perforaciones ocultas al milímetro.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-4.webp" width="360" height="360" loading="lazy" decoding="async" alt="Minibancos de trabajo, prensas y calibración" />
+            <div>
+              <span class="cat-tag">+12 PROYECTOS</span>
+              <h3 class="cat-name">Minibancos, Prensas y Calibración</h3>
+              <p class="cat-desc">Minibanco de escritorio con tornillo de madera, sargentos caseros y escuadras maestras a 90°.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="qual-sec">
+      <div class="wrap-md">
+        <div class="sec-head">
+          <h2 class="sec-title">Estas plantillas son para ti si...</h2>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="qual-box">
+          <ul class="qual-list">
+            <li><span class="q-chk">✓</span><span>Deseas lograr <strong>cortes rectos, limpios y repetibles a 90°</strong> sin gastar fortunas en maquinaria industrial.</span></li>
+            <li><span class="q-chk">✓</span><span>Te frustra <strong>desperdiciar madera o melamina cara</strong> por errores de medición manual o guías imprecisas.</span></li>
+            <li><span class="q-chk">✓</span><span>Tienes sierra circular, router o taladro en casa, pero quieres sacarles <strong>precisión profesional real</strong>.</span></li>
+            <li><span class="q-chk">✓</span><span>Buscas fabricar tus propios accesorios en un fin de semana usando <strong>retazos de madera económicos</strong>.</span></li>
+          </ul>
+          <div class="pills-wrap">
+            <span class="q-pill">✓ Herramientas que ya tienes</span>
+            <span class="q-pill">✓ Medidas en milímetros</span>
+            <span class="q-pill">✓ Celular, tablet o impresión</span>
+            <span class="q-pill">✓ Pago único vitalicio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DEPOIMENTOS COM OS 5 AVATARES NOVOS ANTES DO PREÇO (BG SAND ORIGINAL) -->
+    <section class="rev-sec">
+      <div class="wrap-md">
+        <div class="sec-head">
+          <div class="rev-stars-head" aria-label="5 estrellas">★★★★★</div>
+          <h2 class="sec-title">Lo que dicen quienes ya están usando las plantillas</h2>
+          <p class="sec-sub">4.9 / 5 promedio • Reseñas reales de carpinteros y aficionados</p>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="rev-list">
+          <div class="rev-card">
+            <div class="rev-card-inner">
+              <div>
+                <div class="rev-top">
+                  <span class="rev-stars">★★★★★</span>
+                  <span class="rev-verified">✓ Compra verificada</span>
+                </div>
+                <h3 class="rev-title">“¡Por fin logré cortes circulares perfectos sin adivinar medidas!”</h3>
+                <p class="rev-text">Uso el catálogo directamente en mi tablet en la mesa de trabajo. El sábado armé la guía circular para el router en menos de una hora con madera que ya tenía tirada. Las medidas en milímetros cuadran exactas.</p>
+                <div class="rev-author">Mateo R. — Monterrey, México</div>
+              </div>
+              <div class="rev-photo">
+                <img src="/images/tallernew-rev-1.webp" width="420" height="420" loading="lazy" decoding="async" alt="Mateo R. sosteniendo tablet con +60 Proyectos junto a guía circular" />
+              </div>
+            </div>
+          </div>
+
+          <div class="rev-card">
+            <div class="rev-card-inner">
+              <div>
+                <div class="rev-top">
+                  <span class="rev-stars">★★★★★</span>
+                  <span class="rev-verified">✓ Compra verificada</span>
+                </div>
+                <h3 class="rev-title">“Me ahorré comprar una mesa escuadradora carísima”</h3>
+                <p class="rev-text">Tenía cortes que siempre quedaban con medio milímetro de desvío. Imprimí el plano del trineo de sierra, lo armé en triplay de 18mm y ahora mis cortes salen a 90 grados perfectos de reloj.</p>
+                <div class="rev-author">Roberto G. — Bogotá, Colombia</div>
+              </div>
+              <div class="rev-photo">
+                <img src="/images/tallernew-rev-2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Roberto G. con plano impreso junto a su trineo de sierra terminado" />
+              </div>
+            </div>
+          </div>
+
+          <div class="rev-card">
+            <div class="rev-card-inner">
+              <div>
+                <div class="rev-top">
+                  <span class="rev-stars">★★★★★</span>
+                  <span class="rev-verified">✓ Compra verificada</span>
+                </div>
+                <h3 class="rev-title">“Los ensambles quedaron cerrados sin ni una rendija”</h3>
+                <p class="rev-text">Trabajo en un cuartito pequeño en el patio y consulto las cotas directo desde el celular. Hice la mesa auxiliar de taladro y las uniones a 45° nunca habían salido tan limpias.</p>
+                <div class="rev-author">Diego M. — Madrid, España</div>
+              </div>
+              <div class="rev-photo">
+                <img src="/images/tallernew-rev-3-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Diego M. mostrando marco a 45 grados impecable en su taller" />
+              </div>
+            </div>
+          </div>
+
+          <div class="rev-card">
+            <div class="rev-card-inner">
+              <div>
+                <div class="rev-top">
+                  <span class="rev-stars">★★★★★</span>
+                  <span class="rev-verified">✓ Compra verificada</span>
+                </div>
+                <h3 class="rev-title">“Tenía miedo de no entender por ser digital, ¡pero es facilísimo!”</h3>
+                <p class="rev-text">Creía que los planos digitales serían complicados, pero vienen súper explicados pieza por pieza. Imprimí los primeros proyectos y ya entregué mis primeras bandejas y cajas con acabado perfecto.</p>
+                <div class="rev-author">Carmen L. — Santiago, Chile</div>
+              </div>
+              <div class="rev-photo">
+                <img src="/images/tallernew-rev-4.webp" width="420" height="420" loading="lazy" decoding="async" alt="Carmen L. sosteniendo bandeja y caja de madera terminadas" />
+              </div>
+            </div>
+          </div>
+
+          <div class="rev-card">
+            <div class="rev-card-inner">
+              <div>
+                <div class="rev-top">
+                  <span class="rev-stars">★★★★★</span>
+                  <span class="rev-verified">✓ Compra verificada</span>
+                </div>
+                <h3 class="rev-title">“Imprimí todo en una carpeta y lo tengo siempre a mano”</h3>
+                <p class="rev-text">En cuanto llegó el PDF al correo mandé imprimir los proyectos principales en folios para tenerlos junto al banco. Ya fabriqué la guía de tarugos y cada agujero queda centrado al instante.</p>
+                <div class="rev-author">Eduardo V. — Buenos Aires, Argentina</div>
+              </div>
+              <div class="rev-photo">
+                <img src="/images/tallernew-rev-5-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Eduardo V. con carpeta de planos técnicos y guía de tarugos" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OFERTA ESPECIAL #1 (CARD ORIGINAL COM LINHA DE DIGITAL E TODOS OS BÔNUS NO CHECKLIST) -->
+    <section class="offer-sec" id="oferta-completa">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom:18px;">
+          <h2 class="sec-title">🔥 Asegura tu acceso ahora</h2>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="viewers-wrap">
+          <span class="viewers-pill">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span><strong>47</strong> personas están viendo esta oferta ahora</span>
+          </span>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-badge-corner">⭐ OFERTA ESPECIAL</div>
+          <div class="offer-inner">
+            <h3 class="offer-h3">Paquete Completo + 6 Bonos</h3>
+
+            <div class="offer-mini-img">
+              <img src="/images/tallernew-offer.webp" width="500" height="375" loading="lazy" decoding="async" alt="Paquete digital +60 Proyectos de Plantillas y 6 Bonos Exclusivos" />
+            </div>
+
+            <div class="offer-old">Precio normal: <span class="curr-old line-through">US$ 37,00</span></div>
+            <div class="offer-today">OFERTA SOLO HOY, <span class="today-full">--/--/2026</span></div>
+
+            <div class="offer-price">
+              <span class="curr-sym">US$</span> <span class="curr-val">9,90</span><span class="curr-suf"></span>
+            </div>
+            <p class="offer-pay-sub">Pago único • Acceso digital inmediato y vitalicio</p>
+            <div class="offer-count-pill">+60 proyectos de plantillas en PDF + 6 bonos incluidos</div>
+
+            <div class="offer-list">
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>Acceso completo a los +60 proyectos de plantillas y dispositivos de madera</span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span><strong>Catálogo 100% digital en PDF de alta resolución</strong> para consultar en tu celular, tablet o imprimir en tu taller</span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>Planos técnicos con medidas acotadas en milímetros y paso a paso de fabricación</span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 1: Proyectos Rentables <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 2: Guía de Fresas <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 3: Guía de Ensambles con Tarugos <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 4: Guía de Materiales y Accesorios <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 5: Operación Segura <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🎁 BONO 6: Guía de Ajustes y Calibración <em>(Digital PDF)</em></span></div>
+              <div class="offer-list-item"><span class="o-chk">✓</span><span>🛡️ Garantía vitalicia incondicional: 100% de reembolso sin preguntas</span></div>
+            </div>
+
+            <a class="btn-cta cta-pulse js-checkout-link" href="https://checkout.kashpay.com.br/checkout/checkout-1797096418157">
+              ACCEDER AL PAQUETE COMPLETO AHORA
+            </a>
+            <p class="cta-subnote">Acceso inmediato enviado a tu correo tras confirmar el pago</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CON TU COMPRA HOY RECIBES 6 BONOS EXCLUSIVOS (ESTILO CLARO ORIGINAL) -->
+    <section class="bonus-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="bonus-kicker">Exclusivo del paquete completo</span>
+          <h2 class="sec-title">🎁 Con tu compra hoy recibes 6 Bonos Exclusivos</h2>
+          <p class="sec-sub">Guías digitales complementarias liberadas sin costo adicional</p>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="bonus-grid">
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 15</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-1-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 1 Proyectos Rentables" />
+            <h3 class="bonus-name">1. Proyectos Rentables</h3>
+            <p class="bonus-desc">Aprende a elegir piezas de alta demanda, calcular costos y vender con buen margen.</p>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 12</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-2-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 2 Guía de Fresas" />
+            <h3 class="bonus-name">2. Guía de Fresas</h3>
+            <p class="bonus-desc">Conoce los tipos de fresas y aplicaciones exactas en fresadora/tupía para cortes limpios.</p>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 15</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-3-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 3 Guía de Ensambles con Tarugos" />
+            <h3 class="bonus-name">3. Ensambles con Tarugos</h3>
+            <p class="bonus-desc">Alinea perforaciones precisas y logra uniones ocultas sumamente firmes.</p>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 18</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-4-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 4 Guía de Materiales y Accesorios" />
+            <h3 class="bonus-name">4. Materiales y Accesorios</h3>
+            <p class="bonus-desc">Tornillos, perillas de ajuste y rieles T-Track ideales para construir tus dispositivos.</p>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 12</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-5-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 5 Operación Segura" />
+            <h3 class="bonus-name">5. Operación Segura</h3>
+            <p class="bonus-desc">Domina el sentido correcto de corte y trabaja con empujadores y total seguridad.</p>
+          </div>
+
+          <div class="bonus-card">
+            <div class="bonus-price-pill">
+              <span class="curr-bonus-i line-through">US$ 10</span>
+              <span class="b-off">GRATIS</span>
+            </div>
+            <img src="/images/bonus-6-v6.webp" width="460" height="460" loading="lazy" decoding="async" alt="Bono 6 Guía de Ajustes y Calibración" />
+            <h3 class="bonus-name">6. Ajustes y Calibración</h3>
+            <p class="bonus-desc">Ajusta escuadras a 90° exactos y calibra tus máquinas antes de cada corte.</p>
+          </div>
+        </div>
+
+        <div class="bonus-total-box">
+          <p class="bonus-total-p">💚 Valor total de los 6 bonos: <span class="curr-bonus-total line-through" style="color:var(--color-text-muted);">US$ 82,00</span></p>
+          <p class="bonus-total-free">¡INCLUIDOS 100% GRATIS HOY!</p>
+        </div>
+
+        <div class="comm-strip">
+          🛠️ Más de 6.000 carpinteros y aficionados ya equiparon su taller con este catálogo paso a paso.
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RECAPITULANDO + OFERTA REPETIDA DESCUENTO POR TIEMPO LIMITADO + CTA #2 -->
+    <section class="recap-sec">
+      <div class="wrap-md">
+        <div class="sec-head" style="margin-bottom:20px;">
+          <h2 class="sec-title">Recapitulando todo lo que vas a recibir</h2>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="recap-list">
+          <div class="recap-item">📐 <strong>+60 proyectos completos</strong> de plantillas y dispositivos en madera con medidas en milímetros.</div>
+          <div class="recap-item">📱 <strong>Formato 100% digital en PDF de alta resolución</strong> para ver en celular, tablet o imprimir en papel.</div>
+          <div class="recap-item">🛠️ <strong>Listas de corte, materiales y paso a paso</strong> pensados para armar con retazos económicos.</div>
+          <div class="recap-item">🎁 <strong>Los 6 Bonos Exclusivos en PDF</strong> de regalo (Proyectos Rentables, Fresas, Tarugos, Materiales, Seguridad y Calibración).</div>
+          <div class="recap-item">⚡ <strong>Envío inmediato al correo</strong> tras el pago, con acceso vitalicio y cero mensualidades.</div>
+        </div>
+
+        <div class="repeat-offer" id="oferta-2">
+          <div class="viewers-wrap" style="margin-bottom:10px;">
+            <span class="viewers-pill">
+              <span class="dot-live" aria-hidden="true"></span>
+              <span><strong>47</strong> personas están viendo esta oferta ahora</span>
+            </span>
+          </div>
+          <div class="offer-mini-img">
+            <img src="/images/tallernew-offer.webp" width="500" height="375" loading="lazy" decoding="async" alt="Oferta por tiempo limitado +60 Proyectos de Plantillas" />
+          </div>
+          <div style="font-size:1rem;font-weight:900;color:#b91c1c;letter-spacing:0.04em;text-transform:uppercase;margin-bottom:4px;">
+            DESCUENTO POR TIEMPO LIMITADO
+          </div>
+          <div class="offer-old">Precio normal: <span class="curr-old line-through">US$ 37,00</span></div>
+          <div class="offer-today">OFERTA SOLO HOY, <span class="today-full">--/--/2026</span></div>
+          <div class="offer-price">
+            <span class="curr-sym">US$</span> <span class="curr-val">9,90</span><span class="curr-suf"></span>
+          </div>
+          <p class="offer-pay-sub">Pago único • Acceso digital inmediato + Garantía vitalicia</p>
+          <div style="max-width:420px;margin:12px auto 0;">
+            <a class="btn-cta cta-pulse js-checkout-link" href="https://checkout.kashpay.com.br/checkout/checkout-1797096418157">
+              ACCEDER AL PAQUETE COMPLETO AHORA
+            </a>
+          </div>
+          <p class="cta-subnote">🔒 Compra 100% segura • Garantía vitalicia sin preguntas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. AUTOR JOAQUIM MEDEIROS (LAYOUT ORIGINAL) -->
+    <section class="author-sec">
+      <div class="wrap">
+        <div class="author-grid">
+          <div class="author-avatar">
+            <img src="/images/autor-v6.webp" width="400" height="400" loading="lazy" decoding="async" alt="Joaquim Medeiros" />
+          </div>
+          <div class="author-info">
+            <h2 class="author-name">Joaquim Medeiros</h2>
+            <p class="author-role">Diseñador de cajas acústicas y carpintero con más de 12 años de experiencia, especializado en plantillas de precisión en madera.</p>
+            <p class="author-bio">
+              Comencé en la carpintería diseñando y fabricando cajas acústicas para automóviles y equipos de audio doméstico, donde cada corte exige un sellado hermético y medidas exactas para que los altavoces encajen sin holguras. Para reducir los errores de medición manual y agilizar los trabajos con la fresadora y la sierra, comencé a desarrollar mis propias plantillas y guías de madera. Probé y ajusté cada dispositivo directamente en mi taller hasta desarrollar un método de fabricación sencillo. Organicé los proyectos con planos técnicos, medidas en milímetros, listas de materiales y el paso a paso completo para que puedas fabricar tus propios accesorios y conseguir cortes precisos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PREGUNTAS FRECUENTES (ACORDEÃO NATIVO <details> - MODERN WEB GUIDANCE) -->
+    <section class="faq-sec" aria-labelledby="faq-heading">
+      <div class="wrap-md">
+        <div class="sec-head">
+          <h2 class="sec-title" id="faq-heading">Preguntas Frecuentes</h2>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Necesito tener experiencia en carpintería para hacer los proyectos?</summary>
+            <div class="faq-ans">No necesitas experiencia previa ni máquinas industriales. Cada plano fue pensado paso a paso para talleres pequeños o caseros, indicando qué cortes hacer primero y cómo armar cada plantilla sin complicaciones.</div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Por qué comprar este catálogo en lugar de buscar tutoriales gratuitos?</summary>
+            <div class="faq-ans">En videos gratuitos sueltos casi nunca te entregan las cotas exactas ni el despiece completo, haciendo que pierdas horas y eches a perder madera. Aquí tienes más de 60 dispositivos probados y organizados con todas sus medidas en milímetros para fabricar a la primera.</div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuáles tipos de plantillas y dispositivos están en el catálogo digital?</summary>
+            <div class="faq-ans">Incluye trineos para sierra de banco y circular, compás circular y sleds para router/tupía, mesas de taladro y guías de tarugos, minibancos portátiles, prensas de madera, bloque lijadores y herramientas de calibración a 90°.</div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo hago para acceder y se envía algún libro físico?</summary>
+            <div class="faq-ans">El material es 100% digital en PDF de alta resolución (no enviamos piezas ni libros físicos por correo postal). Tras confirmar tu pago recibes el acceso inmediato en tu correo electrónico para verlo en celular, tablet, computadora o imprimirlo en papel.</div>
+          </details>
+          <details class="faq-item">
+            <summary>¿El valor cobrado es un pago único o tendré mensualidades?</summary>
+            <div class="faq-ans">El cobro es un pago único promocional (equivalente en tu moneda local). No existe ninguna mensualidad, tarifa de mantenimiento ni cobro recurrente posterior. Conservas el catálogo y los 6 bonos de por vida.</div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo funciona la garantía vitalicia para probar el material?</summary>
+            <div class="faq-ans">Cuentas con una Garantía Vitalicia Incondicional para revisar los planos y fabricar tus plantillas sin ninguna prisa. Si consideras que el material no es lo que esperabas, simplemente solicitas el reembolso y te devolvemos el 100% de tu dinero de inmediato, sin preguntas.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. GARANTÍA + FOOTER ORIGINAL -->
+    <section class="guar-sec">
+      <div class="wrap">
+        <div class="guar-grid">
+          <div class="guar-seal">
+            <img src="/images/garantia-v6.webp" width="400" height="400" loading="lazy" decoding="async" alt="Garantía vitalicia del Taller de Plantillas" />
+          </div>
+          <div>
+            <h2 class="guar-h2">Garantía vitalicia incondicional</h2>
+            <p class="guar-p">
+              Tu compra está 100% protegida con nuestra Garantía Vitalicia Incondicional. Tienes todo el tiempo que quieras para acceder al catálogo, revisar los planos técnicos en tu taller, comprobar las medidas acotadas y fabricar tus propios dispositivos. Si por cualquier motivo consideras que el material no es lo que esperabas, solo solicita tu reembolso y te devolveremos el 100% de tu dinero de inmediato, sin preguntas y sin complicaciones. Cero riesgo para ti.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p>© 2026 Taller de Plantillas. Todos los derechos reservados.</p>
+        <p class="f-sub">Contenido digital licenciado para uso personal. Este sitio no forma parte ni está respaldado por Meta Platforms Inc.</p>
+      </div>
+    </footer>
+
+    <!-- Dates, Countdown, UTMs forwarding & Invisible Dynamic Currency Switcher -->
+    <script>
+      (function() {
+        try {
+          var d = new Date();
+          var dd = String(d.getDate()).padStart(2, '0');
+          var mm = String(d.getMonth() + 1).padStart(2, '0');
+          var yyyy = d.getFullYear();
+          var bd = document.getElementById('bar-date');
+          if (bd) bd.textContent = dd + '/' + mm;
+          document.querySelectorAll('.today-full').forEach(function(el) {
+            el.textContent = dd + '/' + mm + '/' + yyyy;
+          });
+          var bt = document.getElementById('bar-timer');
+          if (bt) {
+            var eod = new Date(d);
+            eod.setHours(24, 0, 0, 0);
+            function tick() {
+              var s = Math.max(0, Math.floor((eod - new Date()) / 1000));
+              bt.textContent = [Math.floor(s / 3600), Math.floor((s % 3600) / 60), s % 60]
+                .map(function(n) { return String(n).padStart(2, '0'); }).join(':');
+            }
+            tick();
+            setInterval(tick, 1000);
+          }
+        } catch (e) {}
+
+        try {
+          var q = window.location.search;
+          if (q && q.length > 1) {
+            document.querySelectorAll('.js-checkout-link').forEach(function(a) {
+              var base = a.getAttribute('href');
+              if (base) {
+                a.setAttribute('href', base + (base.indexOf('?') !== -1 ? '&' : '?') + q.substring(1));
+              }
+            });
+          }
+        } catch (e) {}
+
+        var CURRENCIES = {
+          USD: { sym: "US$", val: 9.90, old: 37.00, bonusTotal: 82.00, bonuses: [15, 12, 15, 18, 12, 10], suf: "", fmt: function(n) { return n.toFixed(2).replace(".", ","); } },
+          BRL: { sym: "R$", val: 57.90, old: 197.00, bonusTotal: 480.00, bonuses: [89, 69, 89, 109, 69, 59], suf: "", fmt: function(n) { return n.toFixed(2).replace(".", ","); } },
+          MXN: { sym: "$", val: 199, old: 699, bonusTotal: 1650, bonuses: [299, 239, 299, 359, 239, 199], suf: " MXN", fmt: function(n) { return Math.round(n).toString(); } },
+          COP: { sym: "$", val: 39900, old: 149000, bonusTotal: 349000, bonuses: [65000, 50000, 65000, 79000, 50000, 40000], suf: " COP", fmt: function(n) { return Math.round(n).toLocaleString("es-CO"); } },
+          CLP: { sym: "$", val: 9900, old: 37000, bonusTotal: 85000, bonuses: [15000, 12000, 15000, 19000, 12000, 10000], suf: " CLP", fmt: function(n) { return Math.round(n).toLocaleString("es-CL"); } },
+          ARS: { sym: "$", val: 11900, old: 44000, bonusTotal: 99000, bonuses: [18000, 14500, 18000, 22000, 14500, 12000], suf: " ARS", fmt: function(n) { return Math.round(n).toLocaleString("es-AR"); } },
+          PEN: { sym: "S/", val: 37.90, old: 139.00, bonusTotal: 319.00, bonuses: [59, 47, 59, 70, 47, 39], suf: "", fmt: function(n) { return n.toFixed(2).replace(".", ","); } },
+          EUR: { sym: "€", val: 9.90, old: 37.00, bonusTotal: 82.00, bonuses: [15, 12, 15, 18, 12, 10], suf: "", fmt: function(n) { return n.toFixed(2).replace(".", ","); } },
+          UYU: { sym: "$", val: 390, old: 1450, bonusTotal: 3400, bonuses: [620, 500, 620, 750, 500, 410], suf: " UYU", fmt: function(n) { return Math.round(n).toString(); } },
+          CRC: { sym: "₡", val: 5200, old: 19500, bonusTotal: 43000, bonuses: [7900, 6300, 7900, 9500, 6300, 5100], suf: "", fmt: function(n) { return Math.round(n).toLocaleString("es-CR"); } },
+          GTQ: { sym: "Q", val: 79, old: 290, bonusTotal: 650, bonuses: [120, 95, 120, 145, 95, 75], suf: "", fmt: function(n) { return Math.round(n).toString(); } },
+          PYG: { sym: "₲", val: 78000, old: 290000, bonusTotal: 650000, bonuses: [120000, 95000, 120000, 145000, 95000, 75000], suf: "", fmt: function(n) { return Math.round(n).toLocaleString("es-PY"); } },
+          DOP: { sym: "RD$", val: 590, old: 2200, bonusTotal: 4900, bonuses: [900, 720, 900, 1100, 720, 560], suf: "", fmt: function(n) { return Math.round(n).toString(); } },
+          BOB: { sym: "Bs", val: 69, old: 250, bonusTotal: 570, bonuses: [105, 85, 105, 125, 85, 65], suf: "", fmt: function(n) { return Math.round(n).toString(); } }
+        };
+
+        var TZ_MAP = {
+          "America/Sao_Paulo": "BRL", "America/Recife": "BRL", "America/Bahia": "BRL", "America/Fortaleza": "BRL", "America/Manaus": "BRL",
+          "America/Mexico_City": "MXN", "America/Monterrey": "MXN", "America/Merida": "MXN", "America/Cancun": "MXN", "America/Tijuana": "MXN",
+          "America/Bogota": "COP", "America/Lima": "PEN", "America/Santiago": "CLP",
+          "America/Argentina/Buenos_Aires": "ARS", "America/Buenos_Aires": "ARS",
+          "Europe/Madrid": "EUR", "America/Montevideo": "UYU", "America/Costa_Rica": "CRC",
+          "America/Guatemala": "GTQ", "America/Asuncion": "PYG", "America/Santo_Domingo": "DOP", "America/La_Paz": "BOB"
+        };
+
+        function applyCurrency(c) {
+          if (!c) return;
+          document.querySelectorAll('.curr-sym').forEach(function(el) { el.textContent = c.sym; });
+          document.querySelectorAll('.curr-val').forEach(function(el) { el.textContent = c.fmt(c.val); });
+          document.querySelectorAll('.curr-suf').forEach(function(el) { el.textContent = c.suf || ""; });
+          document.querySelectorAll('.curr-old').forEach(function(el) { el.textContent = c.sym + " " + c.fmt(c.old) + (c.suf || ""); });
+          document.querySelectorAll('.curr-bonus-total').forEach(function(el) { el.textContent = c.sym + " " + c.fmt(c.bonusTotal) + (c.suf || ""); });
+          document.querySelectorAll('.curr-bonus-i').forEach(function(el, i) {
+            if (c.bonuses && c.bonuses[i] !== undefined) {
+              el.textContent = c.sym + (c.sym.slice(-1) === "$" ? "" : " ") + c.fmt(c.bonuses[i]);
+            }
+          });
+        }
+
+        var matched = null;
+        try {
+          var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+          matched = TZ_MAP[tz];
+          if (!matched && tz) {
+            if (tz.indexOf("Sao_Paulo") !== -1 || tz.indexOf("Brazil") !== -1) matched = "BRL";
+            else if (tz.indexOf("Mexico") !== -1) matched = "MXN";
+            else if (tz.indexOf("Argentina") !== -1) matched = "ARS";
+            else if (tz.indexOf("Bogota") !== -1) matched = "COP";
+            else if (tz.indexOf("Santiago") !== -1) matched = "CLP";
+            else if (tz.indexOf("Lima") !== -1) matched = "PEN";
+          }
+        } catch (e) {}
+
+        if (matched && CURRENCIES[matched]) {
+          applyCurrency(CURRENCIES[matched]);
+        } else {
+          fetch("https://api.country.is/")
+            .then(function(r) { return r.ok ? r.json() : null; })
+            .then(function(data) {
+              if (!data || !data.country) return;
+              var map = { BR: "BRL", MX: "MXN", CO: "COP", AR: "ARS", CL: "CLP", PE: "PEN", ES: "EUR", UY: "UYU", CR: "CRC", GT: "GTQ", PY: "PYG", DO: "DOP", BO: "BOB", US: "USD" };
+              var code = map[data.country];
+              if (code && CURRENCIES[code]) applyCurrency(CURRENCIES[code]);
+            })
+            .catch(function() {});
+        }
+      })();
+    </script>
+  </body>
+</html>

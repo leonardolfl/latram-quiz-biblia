@@ -37,6 +37,12 @@ export default defineConfig({
           if (req.url === '/tallernew/white' || req.url === '/tallernew/white.html') {
             req.url = '/sales/tallernew-white.html';
           }
+          if (req.url === '/tallernewv2' || req.url === '/tallernewv2/') {
+            req.url = '/sales/tallernewv2.html';
+          }
+          if (req.url === '/tallernewv2/white' || req.url === '/tallernewv2/white.html') {
+            req.url = '/sales/tallernewv2-white.html';
+          }
           if (req.url === '/upsell' || req.url === '/upsell/') {
             req.url = '/upsell/index.html';
           }
@@ -58,6 +64,8 @@ export default defineConfig({
         oficina_white: resolve(__dirname, 'sales/oficina-white.html'),
         tallernew: resolve(__dirname, 'sales/tallernew.html'),
         tallernew_white: resolve(__dirname, 'sales/tallernew-white.html'),
+        tallernewv2: resolve(__dirname, 'sales/tallernewv2.html'),
+        tallernewv2_white: resolve(__dirname, 'sales/tallernewv2-white.html'),
         upsell: resolve(__dirname, 'upsell/index.html'),
       },
     },

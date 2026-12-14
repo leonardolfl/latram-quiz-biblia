@@ -187,6 +187,123 @@
       "destination": "/sales/tallernew-white.html"
     },
     {
+      "source": "/tallernewv2/cl=no",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/CL=NO",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/cl=NO",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/CL=no",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/cl=no/",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/CL=NO/",
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/tallernewv2.html"
+    },
+    {
+      "source": "/tallernewv2",
+      "destination": "/sales/tallernewv2-white.html"
+    },
+    {
+      "source": "/tallernewv2/",
+      "destination": "/sales/tallernewv2-white.html"
+    },
+    {
+      "source": "/tallernewv2/index.html",
+      "destination": "/sales/tallernewv2-white.html"
+    },
+    {
+      "source": "/tallernewv2/white",
+      "destination": "/sales/tallernewv2-white.html"
+    },
+    {
       "source": "/",
       "has": [
         {
