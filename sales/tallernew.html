@@ -75,7 +75,7 @@
       .hero-sec {
         background: linear-gradient(180deg, #13573c 0%, #0f442f 100%);
         color: #ffffff;
-        padding: 24px 0 30px;
+        padding: 18px 0 24px;
       }
       .hero-kicker {
         display: inline-block;
@@ -88,67 +88,74 @@
         text-transform: uppercase;
         padding: 4px 12px;
         border-radius: 999px;
-        margin-bottom: 12px;
+        margin-bottom: 10px;
       }
       .hero-h1 {
-        font-size: clamp(1.65rem, 5.2vw, 2.5rem);
+        font-size: clamp(1.55rem, 5vw, 2.5rem);
         font-weight: 900;
-        line-height: 1.12;
+        line-height: 1.1;
         letter-spacing: -0.02em;
         color: #f3f7cb;
         text-align: center;
-        margin-bottom: 12px;
+        margin-bottom: 10px;
       }
       .hero-pain {
-        font-size: clamp(1rem, 3.2vw, 1.2rem);
+        font-size: clamp(0.95rem, 3vw, 1.18rem);
         font-weight: 700;
-        line-height: 1.38;
+        line-height: 1.35;
         color: #ffffff;
         text-align: center;
-        margin-bottom: 16px;
-        padding-inline: 6px;
+        margin-bottom: 12px;
+        padding-inline: 4px;
       }
       .hero-sub {
         text-align: center;
-        font-size: 0.875rem;
+        font-size: 0.84rem;
         color: #d7efe3;
         font-weight: 600;
-        margin-bottom: 16px;
+        margin-bottom: 12px;
       }
       .hero-panel {
         background: rgba(255, 255, 255, 0.10);
         border: 1px solid rgba(255, 255, 255, 0.20);
         border-radius: 18px;
-        padding: 18px 16px;
+        padding: 14px 12px;
         display: grid;
-        grid-template-columns: 1fr;
-        gap: 16px;
-        align-items: center;
+        grid-template-columns: 1.4fr 0.78fr;
+        gap: 10px;
+        align-items: end;
+      }
+      @media (max-width: 350px) {
+        .hero-panel { grid-template-columns: 1fr; }
       }
       @media (min-width: 560px) {
-        .hero-panel { grid-template-columns: 1.3fr 0.9fr; padding: 22px; }
+        .hero-panel { grid-template-columns: 1.3fr 0.9fr; gap: 18px; padding: 22px; align-items: center; }
       }
-      .pain-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+      .pain-list { list-style: none; display: flex; flex-direction: column; gap: 7px; }
       .pain-list li {
         display: flex;
         align-items: flex-start;
-        gap: 9px;
-        font-size: 0.92rem;
+        gap: 7px;
+        font-size: 0.8rem;
         font-weight: 600;
         color: #f8fafc;
-        line-height: 1.32;
+        line-height: 1.28;
+      }
+      @media (min-width: 560px) {
+        .pain-list { gap: 9px; }
+        .pain-list li { font-size: 0.92rem; gap: 9px; }
       }
       .chk-gold {
         flex-shrink: 0;
-        width: 20px;
-        height: 20px;
+        width: 17px;
+        height: 17px;
         border-radius: 999px;
         background: #dbe96c;
         color: #0e3826;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-size: 12px;
+        font-size: 10.5px;
         font-weight: 900;
         margin-top: 1px;
       }
@@ -157,37 +164,44 @@
         flex-direction: column;
         align-items: center;
         text-align: center;
+        padding-bottom: 2px;
       }
       .author-frame {
         position: relative;
-        width: 180px;
-        height: 180px;
-        border-radius: 16px;
+        width: 112px;
+        height: 132px;
+        border-radius: 14px;
         overflow: hidden;
-        border: 3px solid #f3f7cb;
-        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+        border: 2.5px solid #f3f7cb;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
       }
       @media (min-width: 560px) {
-        .author-frame { width: 220px; height: 220px; }
+        .author-frame { width: 210px; height: 210px; border-width: 3px; }
       }
-      .author-frame img { width: 100%; height: 100%; object-fit: cover; }
+      .author-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
       .author-tag {
-        margin-top: -14px;
+        margin-top: -11px;
         position: relative;
         z-index: 2;
         background: #ffffff;
         color: #0f442f;
-        font-size: 12px;
+        font-size: 10px;
         font-weight: 800;
-        padding: 4px 12px;
+        padding: 3px 8px;
         border-radius: 999px;
+        white-space: nowrap;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
       }
       .author-role {
-        margin-top: 6px;
-        font-size: 11.5px;
+        margin-top: 5px;
+        font-size: 10px;
+        line-height: 1.25;
         color: #d7efe3;
         font-weight: 500;
+      }
+      @media (min-width: 560px) {
+        .author-tag { font-size: 12px; padding: 4px 12px; margin-top: -14px; }
+        .author-role { font-size: 11.5px; }
       }
 
       /* BAND RIBBON */
@@ -898,7 +912,7 @@
           <span class="curr-sym">US$</span> <span class="curr-val">9,90</span><span class="curr-suf"></span>
         </div>
 
-        <a class="cta-btn cta-pulse js-checkout-link" href="https://checkout.kashpay.com/checkout/checkout-1797096418157">
+        <a class="cta-btn cta-pulse js-checkout-link" href="https://checkout.kashpay.com.br/checkout/checkout-1797096418157">
           <span aria-hidden="true">🛒</span>
           <span>SÍ, QUIERO LAS +60 PLANTILLAS</span>
         </a>
@@ -991,7 +1005,7 @@
           <span class="curr-sym">US$</span> <span class="curr-val">9,90</span><span class="curr-suf"></span>
         </div>
 
-        <a class="cta-btn cta-pulse js-checkout-link" href="https://checkout.kashpay.com/checkout/checkout-1797096418157">
+        <a class="cta-btn cta-pulse js-checkout-link" href="https://checkout.kashpay.com.br/checkout/checkout-1797096418157">
           <span aria-hidden="true">🛒</span>
           <span>SÍ, QUIERO LAS +60 PLANTILLAS</span>
         </a>
