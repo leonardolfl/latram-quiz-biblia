@@ -141,10 +141,143 @@
       }
       .hero-btn-wrap { max-width: 400px; margin: 0 auto; }
 
-      /* SECTION 2: WHAT YOU WILL FIND (CATEGORÍAS VERTICALES NO ESTILO ORIGINAL) */
+      /* SECTION 2: HORIZONTAL CAROUSEL ("LO QUE VAS A RECIBIR" FROM OFICINA) */
+      .carousel-sec {
+        background: #ffffff;
+        padding: 40px 0 44px;
+        border-top: 1px solid var(--color-line);
+        overflow: hidden;
+        scroll-margin-top: 56px;
+      }
+      .carousel-wrap { position: relative; width: 100%; }
+      .carousel-controls {
+        position: absolute;
+        inset-block: 0;
+        inset-inline: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        pointer-events: none;
+        z-index: 10;
+      }
+      .carousel-btn {
+        pointer-events: auto;
+        width: 38px;
+        height: 38px;
+        border-radius: 999px;
+        border: 1px solid var(--color-line);
+        background: rgba(255, 255, 255, 0.94);
+        color: var(--color-guarantee);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        font-weight: 900;
+        cursor: pointer;
+        touch-action: manipulation;
+        transition: background-color 0.15s ease, transform 0.15s ease;
+      }
+      .carousel-btn:hover { background: #ffffff; transform: scale(1.06); }
+      .carousel-btn:focus-visible, .carousel-dots button:focus-visible {
+        outline: 3px solid var(--color-action);
+        outline-offset: 2px;
+      }
+      .carousel-track {
+        display: flex;
+        gap: 16px;
+        padding: 8px 16px 14px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        touch-action: pan-x pan-y;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        cursor: grab;
+        user-select: none;
+      }
+      .carousel-track::-webkit-scrollbar { display: none; }
+      .carousel-track:active { cursor: grabbing; }
+      @media (min-width: 640px) { .carousel-track { gap: 22px; padding: 10px 24px 18px; } }
+      .c-slide {
+        flex: 0 0 236px;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #ffffff;
+        border: 1px solid var(--color-line);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        display: flex;
+        flex-direction: column;
+      }
+      @media (min-width: 640px) { .c-slide { flex: 0 0 278px; } }
+      .c-img-box {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        background: var(--color-sand);
+        overflow: hidden;
+      }
+      .c-img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        pointer-events: none;
+      }
+      .c-cap {
+        padding: 12px 14px;
+        min-height: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-top: 1px solid var(--color-line);
+        font-size: 0.86rem;
+        font-weight: 700;
+        color: var(--color-text);
+        line-height: 1.3;
+      }
+      @media (min-width: 640px) { .c-cap { font-size: 0.94rem; min-height: 74px; } }
+      .carousel-dots {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        margin-top: 10px;
+      }
+      .carousel-dots button {
+        width: 10px;
+        height: 10px;
+        padding: 0;
+        border-radius: 999px;
+        border: 7px solid transparent;
+        background-clip: padding-box;
+        background-color: #cfc6b8;
+        cursor: pointer;
+        box-sizing: content-box;
+        touch-action: manipulation;
+        transition: background-color 0.2s ease, width 0.2s ease;
+      }
+      .carousel-dots button[aria-current="true"] {
+        background-color: var(--color-primary);
+        width: 24px;
+      }
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+      .carousel-cta-wrap {
+        max-width: 380px;
+        margin: 22px auto 0;
+        padding-inline: 16px;
+      }
+
+      /* SECTION 3: WHAT YOU WILL FIND (4 CATEGORÍAS VERTICALES + ESTILO ORIGINAL) */
       .cat-sec {
         background: #ffffff;
         padding: 44px 0;
+        border-top: 1px solid var(--color-line);
         scroll-margin-top: 56px;
       }
       .sec-head { text-align: center; margin-bottom: 28px; }
@@ -200,10 +333,10 @@
       .cat-name { font-size: 1.05rem; font-weight: 800; color: var(--color-text); line-height: 1.25; margin-bottom: 5px; }
       .cat-desc { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.45; }
 
-      /* SECTION 3: ESTAS PLANTILLAS SON PARA TI SI... (IVORY + BORDER LINE) */
+      /* SECTION 4: ESTAS PLANTILLAS SON PARA TI SI... (COPY EXACTA DE TALLERNEW EN PALETA CLARA) */
       .qual-sec {
         background: var(--color-ivory);
-        padding: 40px 0;
+        padding: 42px 0;
         border-top: 1px solid var(--color-line);
       }
       .qual-box {
@@ -213,20 +346,61 @@
         padding: 22px 18px;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
       }
-      .qual-list { list-style: none; display: flex; flex-direction: column; gap: 13px; margin-bottom: 20px; }
+      .qual-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-bottom: 22px; }
       .qual-list li {
         display: flex;
         align-items: flex-start;
-        gap: 10px;
-        font-size: 0.94rem;
+        gap: 11px;
+        font-size: 0.95rem;
         color: var(--color-text);
-        line-height: 1.45;
+        line-height: 1.48;
       }
       .q-chk {
         flex-shrink: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
+        background: var(--color-primary);
+        color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        font-weight: 900;
+        margin-top: 2px;
+      }
+      .qual-bridge {
+        text-align: center;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--color-primary);
+        line-height: 1.42;
+        margin: 0 auto 16px;
+        padding-top: 16px;
+        border-top: 1px solid var(--color-line);
+      }
+      .pills-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .q-pill-row {
+        background: var(--color-ivory);
+        color: var(--color-text);
+        border: 1px solid var(--color-line);
+        border-radius: 999px;
+        padding: 10px 15px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.88rem;
+        font-weight: 700;
+      }
+      .q-pill-dot {
+        flex-shrink: 0;
         width: 22px;
         height: 22px;
-        border-radius: 6px;
+        border-radius: 999px;
         background: var(--color-primary);
         color: #ffffff;
         display: inline-flex;
@@ -234,24 +408,6 @@
         justify-content: center;
         font-size: 12px;
         font-weight: 900;
-        margin-top: 2px;
-      }
-      .pills-wrap {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        justify-content: center;
-        padding-top: 14px;
-        border-top: 1px solid var(--color-line);
-      }
-      .q-pill {
-        background: var(--color-sand);
-        color: var(--color-primary);
-        border: 1px solid var(--color-line);
-        border-radius: 999px;
-        padding: 6px 12px;
-        font-size: 12px;
-        font-weight: 700;
       }
 
       /* SECTION 4: SOCIAL PROOF WITH NEW AVATARS BEFORE PRICE (BG SAND ORIGINAL) */
@@ -689,61 +845,82 @@
         Accede a planos técnicos con medidas acotadas en milímetros, listas de materiales y el paso a paso de fabricación para construir tus propios accesorios en tu taller.
       </p>
       <div class="hero-btn-wrap">
-        <button type="button" class="btn-cta cta-pulse" onclick="document.getElementById('que-vas-encontrar').scrollIntoView({behavior:'smooth'});">
+        <button type="button" class="btn-cta cta-pulse" onclick="document.getElementById('lo-que-vas-a-recibir').scrollIntoView({behavior:'smooth'});">
           VER LOS PROYECTOS AHORA
         </button>
       </div>
     </section>
 
-    <!-- 3. QUÉ VAS A ENCONTRAR + PARA TI SI... (ESTILO CLARO ORIGINAL) -->
-    <section class="cat-sec" id="que-vas-encontrar">
+    <!-- 3. CARROSSEL HORIZONTAL DESLIZANTE ORIGINAL ("LO QUE VAS A RECIBIR") -->
+    <section class="carousel-sec" id="lo-que-vas-a-recibir" aria-roledescription="carousel" aria-label="Lo Que Vas a Recibir">
       <div class="wrap">
-        <div class="sec-head">
-          <h2 class="sec-title">Lo que vas a recibir y encontrar dentro</h2>
-          <p class="sec-sub">+60 proyectos organizados por herramienta y listos para construir en casa</p>
+        <div class="sec-head" style="margin-bottom:20px;">
+          <h2 class="sec-title">Lo Que Vas a Recibir</h2>
           <div class="sec-bar"></div>
         </div>
+      </div>
 
-        <div class="cat-grid">
-          <article class="cat-card">
-            <img src="/images/tallernew-cat-1.webp" width="360" height="360" loading="lazy" decoding="async" alt="Plantillas para router y tupía en madera" />
-            <div>
-              <span class="cat-tag">+18 PROYECTOS</span>
-              <h3 class="cat-name">Plantillas para Router y Tupía</h3>
-              <p class="cat-desc">Trineos para aplanar tableros, compás circular perfecto, rebajes, ranuras y cajas de espiga sin astillas.</p>
-            </div>
-          </article>
-
-          <article class="cat-card">
-            <img src="/images/tallernew-cat-2.webp" width="360" height="360" loading="lazy" decoding="async" alt="Guías de corte recto y trineos de sierra" />
-            <div>
-              <span class="cat-tag">+16 PROYECTOS</span>
-              <h3 class="cat-name">Guías para Sierra Circular y Mesa</h3>
-              <p class="cat-desc">Trineos de corte transversal a 90° exactos, guías de 45°, regla recta y topes de repetición precisos.</p>
-            </div>
-          </article>
-
-          <article class="cat-card">
-            <img src="/images/tallernew-cat-3.webp" width="360" height="360" loading="lazy" decoding="async" alt="Dispositivos para taladro y ensambles con tarugos" />
-            <div>
-              <span class="cat-tag">+14 PROYECTOS</span>
-              <h3 class="cat-name">Dispositivos de Taladro y Tarugos</h3>
-              <p class="cat-desc">Mesas de taladro con rieles T-Track, guías centradoras para tarugos y perforaciones ocultas al milímetro.</p>
-            </div>
-          </article>
-
-          <article class="cat-card">
-            <img src="/images/tallernew-cat-4.webp" width="360" height="360" loading="lazy" decoding="async" alt="Minibancos de trabajo, prensas y calibración" />
-            <div>
-              <span class="cat-tag">+12 PROYECTOS</span>
-              <h3 class="cat-name">Minibancos, Prensas y Calibración</h3>
-              <p class="cat-desc">Minibanco de escritorio con tornillo de madera, sargentos caseros y escuadras maestras a 90°.</p>
-            </div>
-          </article>
+      <div class="carousel-wrap" id="tv2-carousel-wrap">
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="c-prev" aria-label="Proyecto anterior">‹</button>
+          <button type="button" class="carousel-btn" id="c-next" aria-label="Siguiente proyecto">›</button>
         </div>
+
+        <div class="carousel-track" id="c-track" tabindex="0" role="group" aria-label="Proyectos del catálogo">
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="1 de 10" data-index="0">
+            <div class="c-img-box"><img src="/images/carrossel-1-v6.webp" width="375" height="500" loading="eager" decoding="async" alt="60 proyectos prácticos para equipar tu taller" draggable="false" /></div>
+            <div class="c-cap">60 proyectos prácticos para equipar tu taller</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="2 de 10" data-index="1">
+            <div class="c-img-box"><img src="/images/carrossel-2-v6.webp" width="375" height="500" loading="eager" decoding="async" alt="Lijadora de tambor para calibrar madera" draggable="false" /></div>
+            <div class="c-cap">Lijadora de tambor para calibrar madera</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="3 de 10" data-index="2">
+            <div class="c-img-box"><img src="/images/carrossel-3-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Plantilla para hacer cortes circulares en la fresadora" draggable="false" /></div>
+            <div class="c-cap">Plantilla para hacer cortes circulares en la fresadora</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="4 de 10" data-index="3">
+            <div class="c-img-box"><img src="/images/carrossel-4-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Plantilla de tarugos para perforaciones alineadas" draggable="false" /></div>
+            <div class="c-cap">Plantilla de tarugos para perforaciones alineadas</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="5 de 10" data-index="4">
+            <div class="c-img-box"><img src="/images/carrossel-5-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Dispositivo de fresadora para aplanar tablones" draggable="false" /></div>
+            <div class="c-cap">Dispositivo de fresadora para aplanar tablones</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="6 de 10" data-index="5">
+            <div class="c-img-box"><img src="/images/carrossel-6-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Guía de corte recto para sierra circular y fresadora" draggable="false" /></div>
+            <div class="c-cap">Guía de corte recto para sierra circular y fresadora</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="7 de 10" data-index="6">
+            <div class="c-img-box"><img src="/images/carrossel-7-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Mesa de taladro con tope para repetición exacta" draggable="false" /></div>
+            <div class="c-cap">Mesa de taladro con tope para repetición exacta</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="8 de 10" data-index="7">
+            <div class="c-img-box"><img src="/images/carrossel-8-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Trineos de corte para sierra en escuadra y ángulo" draggable="false" /></div>
+            <div class="c-cap">Trineos de corte para sierra en escuadra y ángulo</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="9 de 10" data-index="8">
+            <div class="c-img-box"><img src="/images/carrossel-9-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Mini banco ajustable para mecanizar piezas pequeñas" draggable="false" /></div>
+            <div class="c-cap">Mini banco ajustable para mecanizar piezas pequeñas</div>
+          </div>
+          <div class="c-slide" role="group" aria-roledescription="slide" aria-label="10 de 10" data-index="9">
+            <div class="c-img-box"><img src="/images/carrossel-10-v6.webp" width="375" height="500" loading="lazy" decoding="async" alt="Plantilla ajustable para ensambles de caja y espiga" draggable="false" /></div>
+            <div class="c-cap">Plantilla ajustable para ensambles de caja y espiga</div>
+          </div>
+        </div>
+
+        <p class="visually-hidden" id="c-status" role="status" aria-live="polite"></p>
+        <nav class="carousel-dots" id="c-dots" aria-label="Elegir proyecto del catálogo"></nav>
+      </div>
+
+      <div class="carousel-cta-wrap">
+        <button type="button" class="btn-cta" onclick="document.getElementById('oferta-completa').scrollIntoView({behavior:'smooth'});">
+          VER LA OFERTA COMPLETA
+        </button>
       </div>
     </section>
 
+    <!-- 4. ESTAS PLANTILLAS SON PARA TI SI... (COPY EXACTA DE TALLERNEW EN PALETA CLARA) -->
     <section class="qual-sec">
       <div class="wrap-md">
         <div class="sec-head">
@@ -752,28 +929,77 @@
         </div>
         <div class="qual-box">
           <ul class="qual-list">
-            <li><span class="q-chk">✓</span><span>Deseas lograr <strong>cortes rectos, limpios y repetibles a 90°</strong> sin gastar fortunas en maquinaria industrial.</span></li>
-            <li><span class="q-chk">✓</span><span>Te frustra <strong>desperdiciar madera o melamina cara</strong> por errores de medición manual o guías imprecisas.</span></li>
-            <li><span class="q-chk">✓</span><span>Tienes sierra circular, router o taladro en casa, pero quieres sacarles <strong>precisión profesional real</strong>.</span></li>
-            <li><span class="q-chk">✓</span><span>Buscas fabricar tus propios accesorios en un fin de semana usando <strong>retazos de madera económicos</strong>.</span></li>
+            <li><span class="q-chk">✓</span><span>Deseas lograr cortes limpios, rectos y repetibles desde el primer intento usando tus herramientas manuales o de banco.</span></li>
+            <li><span class="q-chk">✓</span><span>Te frustra echar a perder tableros costosos porque el disco se desvía o las perforaciones no coinciden al ensamblar.</span></li>
+            <li><span class="q-chk">✓</span><span>Tienes sierra circular, router, taladro o sierra de mesa, pero sientes que todavía les falta precisión de taller profesional.</span></li>
+            <li><span class="q-chk">✓</span><span>Quieres armar dispositivos prácticos en un fin de semana usando retazos y madera económica que ya tienes en casa.</span></li>
+            <li><span class="q-chk">✓</span><span>Buscas planos claros con medidas acotadas en milímetros y despieces listos para ver en el celular o imprimir en tu taller.</span></li>
           </ul>
-          <div class="pills-wrap">
-            <span class="q-pill">✓ Herramientas que ya tienes</span>
-            <span class="q-pill">✓ Medidas en milímetros</span>
-            <span class="q-pill">✓ Celular, tablet o impresión</span>
-            <span class="q-pill">✓ Pago único vitalicio</span>
+          <p class="qual-bridge">
+            Descubre cómo convertir cualquier espacio en un taller de precisión — sin máquinas CNC carísimas y sin gastar de más...
+          </p>
+          <div class="pills-stack">
+            <div class="q-pill-row"><span class="q-pill-dot">✓</span><span>Trabajas con las herramientas que ya tienes en casa.</span></div>
+            <div class="q-pill-row"><span class="q-pill-dot">✓</span><span>Medidas claras paso a paso — sin cálculos complicados.</span></div>
+            <div class="q-pill-row"><span class="q-pill-dot">✓</span><span>Ideal tanto para aficionados como para carpinteros con experiencia.</span></div>
+            <div class="q-pill-row"><span class="q-pill-dot">✓</span><span>Descarga al celular, tablet o imprime cada plano en hoja común.</span></div>
+            <div class="q-pill-row"><span class="q-pill-dot">✓</span><span>Sin mensualidades: pagas una vez y es tuyo para siempre.</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. DEPOIMENTOS COM OS 5 AVATARES NOVOS ANTES DO PREÇO (BG SAND ORIGINAL) -->
+    <!-- 5. ¿QUÉ VAS A ENCONTRAR EN ESTAS PLANTILLAS? (4 CATEGORÍAS EXACTAS DE TALLERNEW) -->
+    <section class="cat-sec" id="que-vas-encontrar">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">¿Qué vas a encontrar en estas plantillas?</h2>
+          <div class="sec-bar"></div>
+        </div>
+
+        <div class="cat-grid">
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-1.webp" width="360" height="360" loading="lazy" decoding="async" alt="Plantillas y trineos para router y tupía en madera" />
+            <div>
+              <h3 class="cat-name">+18 Plantillas para Router y Tupía</h3>
+              <p class="cat-desc">Trineos para aplanar tablas alabeadas, compás para cortes circulares perfectos, guías para rebajes, ranuras, cajas de espiga y copiado de cantos con acabado limpio sin astillas.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-2.webp" width="360" height="360" loading="lazy" decoding="async" alt="Trineos de corte transversal y guías rectas para sierra" />
+            <div>
+              <h3 class="cat-name">+16 Guías para Sierra Circular y Mesa</h3>
+              <p class="cat-desc">Trineos de corte transversal a 90° exactos (crosscut sled), guías de inglete a 45°, regla recta para cortar tableros enteros con sierra manual y topes micrométricos de repetición.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-3.webp" width="360" height="360" loading="lazy" decoding="async" alt="Mesas auxiliares de taladro y plantillas para tarugos" />
+            <div>
+              <h3 class="cat-name">+14 Dispositivos de Taladro y Tarugos</h3>
+              <p class="cat-desc">Mesas de taladro con rieles T-Track y topes ajustables, plantillas centradoras para ensambles ocultos con tarugos, perforaciones inclinadas y guías de bisagras.</p>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img src="/images/tallernew-cat-4.webp" width="360" height="360" loading="lazy" decoding="async" alt="Minibancos de trabajo, prensas y escuadras de calibración" />
+            <div>
+              <h3 class="cat-name">+12 Minibancos, Prensas y Calibración</h3>
+              <p class="cat-desc">Minibanco de escritorio portátil, prensas y sargentos de madera, tacos lijadores curvos y escuadras maestras de calibración para ajustar tus máquinas en minutos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DEPOIMENTOS COM OS 5 AVATARES NOVOS ANTES DO PREÇO (COPY EXACTA DE TALLERNEW) -->
     <section class="rev-sec">
       <div class="wrap-md">
         <div class="sec-head">
-          <div class="rev-stars-head" aria-label="5 estrellas">★★★★★</div>
-          <h2 class="sec-title">Lo que dicen quienes ya están usando las plantillas</h2>
-          <p class="sec-sub">4.9 / 5 promedio • Reseñas reales de carpinteros y aficionados</p>
+          <div class="rev-stars-head" aria-label="Calificación 5 estrellas">★★★★★</div>
+          <h2 class="sec-title">Lo que dicen quienes ya armaron sus plantillas</h2>
+          <p class="sec-sub">Valoración media 4.9 / 5 de clientes verificados en Latinoamérica y España</p>
           <div class="sec-bar"></div>
         </div>
 
@@ -790,7 +1016,7 @@
                 <div class="rev-author">Mateo R. — Monterrey, México</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-1.webp" width="420" height="420" loading="lazy" decoding="async" alt="Mateo R. sosteniendo tablet con +60 Proyectos junto a guía circular" />
+                <img src="/images/tallernew-rev-1.webp" width="420" height="420" loading="lazy" decoding="async" alt="Mateo R. sosteniendo tablet con planos +60 Proyectos junto a su guía circular de router" />
               </div>
             </div>
           </div>
@@ -803,11 +1029,11 @@
                   <span class="rev-verified">✓ Compra verificada</span>
                 </div>
                 <h3 class="rev-title">“Me ahorré comprar una mesa escuadradora carísima”</h3>
-                <p class="rev-text">Tenía cortes que siempre quedaban con medio milímetro de desvío. Imprimí el plano del trineo de sierra, lo armé en triplay de 18mm y ahora mis cortes salen a 90 grados perfectos de reloj.</p>
+                <p class="rev-text">Tenía cortes que siempre quedaban con medio milímetro de desvío. Imprimí el plano del trineo de sierra, lo armé en triplay de 18mm y ahora mis cortes salen a 90 grados perfectos de reloj. Vale muchísimo más de lo que cuesta.</p>
                 <div class="rev-author">Roberto G. — Bogotá, Colombia</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Roberto G. con plano impreso junto a su trineo de sierra terminado" />
+                <img src="/images/tallernew-rev-2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Roberto G. con plano técnico impreso junto al trineo para sierra de banco terminado" />
               </div>
             </div>
           </div>
@@ -820,11 +1046,11 @@
                   <span class="rev-verified">✓ Compra verificada</span>
                 </div>
                 <h3 class="rev-title">“Los ensambles quedaron cerrados sin ni una rendija”</h3>
-                <p class="rev-text">Trabajo en un cuartito pequeño en el patio y consulto las cotas directo desde el celular. Hice la mesa auxiliar de taladro y las uniones a 45° nunca habían salido tan limpias.</p>
+                <p class="rev-text">Trabajo en un cuartito pequeño en el patio y consulto las cotas directo desde el celular. Hice la mesa auxiliar de taladro y la guía de 45°. Nunca había logrado esquinas tan limpias en mis muebles.</p>
                 <div class="rev-author">Diego M. — Madrid, España</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-3-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Diego M. mostrando marco a 45 grados impecable en su taller" />
+                <img src="/images/tallernew-rev-3-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Diego M. mostrando marco a 45 grados impecable junto a su mesa de taladro y celular" />
               </div>
             </div>
           </div>
@@ -837,11 +1063,11 @@
                   <span class="rev-verified">✓ Compra verificada</span>
                 </div>
                 <h3 class="rev-title">“Tenía miedo de no entender por ser digital, ¡pero es facilísimo!”</h3>
-                <p class="rev-text">Creía que los planos digitales serían complicados, pero vienen súper explicados pieza por pieza. Imprimí los primeros proyectos y ya entregué mis primeras bandejas y cajas con acabado perfecto.</p>
+                <p class="rev-text">Creía que los planos digitales serían difíciles de leer, pero vienen súper explicados pieza por pieza. Imprimí los primeros proyectos, los dejé sobre mi banco y ya entregué mis primeras bandejas y cajas con acabado perfecto.</p>
                 <div class="rev-author">Carmen L. — Santiago, Chile</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-4.webp" width="420" height="420" loading="lazy" decoding="async" alt="Carmen L. sosteniendo bandeja y caja de madera terminadas" />
+                <img src="/images/tallernew-rev-4.webp" width="420" height="420" loading="lazy" decoding="async" alt="Carmen L. sosteniendo bandeja y caja de madera terminada con los planos detrás" />
               </div>
             </div>
           </div>
@@ -854,11 +1080,11 @@
                   <span class="rev-verified">✓ Compra verificada</span>
                 </div>
                 <h3 class="rev-title">“Imprimí todo en una carpeta y lo tengo siempre a mano”</h3>
-                <p class="rev-text">En cuanto llegó el PDF al correo mandé imprimir los proyectos principales en folios para tenerlos junto al banco. Ya fabriqué la guía de tarugos y cada agujero queda centrado al instante.</p>
+                <p class="rev-text">En cuanto llegó el PDF al correo mandé imprimir los proyectos principales en folios plásticos para no ensuciarlos con aserrín. Ya fabriqué la guía de tarugos y cada agujero queda alineado al centro al instante.</p>
                 <div class="rev-author">Eduardo V. — Buenos Aires, Argentina</div>
               </div>
               <div class="rev-photo">
-                <img src="/images/tallernew-rev-5-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Eduardo V. con carpeta de planos técnicos y guía de tarugos" />
+                <img src="/images/tallernew-rev-5-v2.webp" width="420" height="420" loading="lazy" decoding="async" alt="Eduardo V. con carpeta de planos impresos y plantilla de tarugos terminada" />
               </div>
             </div>
           </div>
@@ -1127,6 +1353,155 @@
         <p class="f-sub">Contenido digital licenciado para uso personal. Este sitio no forma parte ni está respaldado por Meta Platforms Inc.</p>
       </div>
     </footer>
+
+    <!-- Horizontal Carousel ("Lo Que Vas a Recibir": auto-glide sideways + manual swipe + controls) -->
+    <script>
+      (function() {
+        try {
+          var track = document.getElementById('c-track');
+          var dotsNav = document.getElementById('c-dots');
+          var statusEl = document.getElementById('c-status');
+          var btnPrev = document.getElementById('c-prev');
+          var btnNext = document.getElementById('c-next');
+          if (!track) return;
+
+          var slides = Array.prototype.slice.call(track.querySelectorAll('.c-slide'));
+          var total = slides.length;
+          if (!total) return;
+
+          // Build accessible marker dots
+          var dotBtns = slides.map(function(_, idx) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('aria-label', 'Ir al proyecto ' + (idx + 1) + ' de ' + total);
+            if (idx === 0) b.setAttribute('aria-current', 'true');
+            b.addEventListener('click', function() { goToSlide(idx, true); });
+            if (dotsNav) dotsNav.appendChild(b);
+            return b;
+          });
+
+          // Clone set visually at end for seamless infinite auto-scroll (hidden from AT)
+          var setWidth = 0;
+          slides.forEach(function(slide) {
+            var clone = slide.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            clone.setAttribute('inert', '');
+            track.appendChild(clone);
+          });
+
+          function measureSetWidth() {
+            var firstClone = track.children[total];
+            if (firstClone) {
+              setWidth = firstClone.offsetLeft - slides[0].offsetLeft;
+            }
+          }
+          measureSetWidth();
+          window.addEventListener('resize', measureSetWidth, { passive: true });
+
+          var currentIdx = 0;
+          var pausedUntil = 0;
+          var isDragging = false;
+          var dragStartX = 0;
+          var dragStartScroll = 0;
+          var scrollAcc = 0;
+          var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+          function setActiveDot(idx, announce) {
+            var wrapped = ((idx % total) + total) % total;
+            if (wrapped === currentIdx && !announce) return;
+            currentIdx = wrapped;
+            dotBtns.forEach(function(btn, i) {
+              if (i === wrapped) btn.setAttribute('aria-current', 'true');
+              else btn.removeAttribute('aria-current');
+            });
+            if (announce && statusEl) {
+              statusEl.textContent = 'Proyecto ' + (wrapped + 1) + ' de ' + total;
+            }
+          }
+
+          function goToSlide(idx, announce) {
+            pausedUntil = Date.now() + 3500;
+            var target = ((idx % total) + total) % total;
+            var slideEl = slides[target];
+            if (!slideEl) return;
+            var left = slideEl.offsetLeft - (track.clientWidth - slideEl.offsetWidth) / 2;
+            left = Math.max(0, left);
+            scrollAcc = left;
+            track.scrollTo({ left: left, behavior: reducedMotion ? 'auto' : 'smooth' });
+            setActiveDot(target, announce);
+          }
+
+          if (btnPrev) {
+            btnPrev.addEventListener('click', function() {
+              goToSlide(currentIdx - 1, true);
+            });
+          }
+          if (btnNext) {
+            btnNext.addEventListener('click', function() {
+              goToSlide(currentIdx + 1, true);
+            });
+          }
+
+          // Native drag / swipe & pause-on-interact
+          track.addEventListener('pointerdown', function(e) {
+            if (e.pointerType === 'mouse') {
+              isDragging = true;
+              dragStartX = e.clientX;
+              dragStartScroll = track.scrollLeft;
+            }
+            pausedUntil = Date.now() + 4000;
+          });
+          window.addEventListener('pointermove', function(e) {
+            if (!isDragging) return;
+            var dx = e.clientX - dragStartX;
+            track.scrollLeft = dragStartScroll - dx;
+            scrollAcc = track.scrollLeft;
+            pausedUntil = Date.now() + 4000;
+          }, { passive: true });
+          window.addEventListener('pointerup', function() { isDragging = false; }, { passive: true });
+          track.addEventListener('touchstart', function() { pausedUntil = Date.now() + 4000; }, { passive: true });
+          track.addEventListener('mouseenter', function() { pausedUntil = Date.now() + 60000; });
+          track.addEventListener('mouseleave', function() { pausedUntil = Date.now() + 800; });
+          track.addEventListener('focusin', function() { pausedUntil = Date.now() + 60000; });
+          track.addEventListener('focusout', function() { pausedUntil = Date.now() + 1200; });
+
+          // rAF scroll marker sync
+          var syncPending = false;
+          track.addEventListener('scroll', function() {
+            if (syncPending) return;
+            syncPending = true;
+            requestAnimationFrame(function() {
+              syncPending = false;
+              var center = track.scrollLeft + track.clientWidth / 2;
+              var stepW = setWidth ? (setWidth / total) : 260;
+              var approx = Math.round(((center - stepW / 2) % (setWidth || stepW * total)) / stepW);
+              setActiveDot(approx, false);
+            });
+          }, { passive: true });
+
+          // Continuous smooth sideways glide (~58 px/s, matching original taller)
+          if (!reducedMotion) {
+            var lastTs = 0;
+            scrollAcc = track.scrollLeft;
+            function step(ts) {
+              if (!lastTs) lastTs = ts;
+              var dt = Math.min(48, ts - lastTs);
+              lastTs = ts;
+              if (!isDragging && Date.now() > pausedUntil && setWidth > 0) {
+                if (Math.abs(track.scrollLeft - scrollAcc) > 3) {
+                  scrollAcc = track.scrollLeft;
+                }
+                scrollAcc += dt * 0.058;
+                if (scrollAcc >= setWidth) scrollAcc -= setWidth;
+                track.scrollLeft = scrollAcc;
+              }
+              requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <!-- Dates, Countdown, UTMs forwarding & Invisible Dynamic Currency Switcher -->
     <script>
