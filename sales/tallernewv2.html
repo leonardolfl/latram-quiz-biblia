@@ -1389,6 +1389,24 @@
             track.appendChild(clone);
           });
 
+          // Warm up offscreen horizontal slides when carousel nears viewport (preserves Hero LCP)
+          function warmCarouselImages() {
+            track.querySelectorAll('img[loading="lazy"]').forEach(function(img) {
+              img.loading = 'eager';
+            });
+          }
+          if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function(entries) {
+              if (entries[0] && entries[0].isIntersecting) {
+                warmCarouselImages();
+                io.disconnect();
+              }
+            }, { rootMargin: '400px 0px' });
+            io.observe(track);
+          } else {
+            warmCarouselImages();
+          }
+
           function measureSetWidth() {
             var firstClone = track.children[total];
             if (firstClone) {
