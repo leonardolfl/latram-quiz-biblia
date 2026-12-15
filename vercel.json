@@ -304,6 +304,123 @@
       "destination": "/sales/tallernewv2-white.html"
     },
     {
+      "source": "/backup.taller/cl=no",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/CL=NO",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/cl=NO",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/CL=no",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/cl=no/",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/CL=NO/",
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/",
+      "has": [
+        {
+          "type": "query",
+          "key": "CL",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "NO"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "cl",
+          "value": "no"
+        }
+      ],
+      "destination": "/sales/backup-taller.html"
+    },
+    {
+      "source": "/backup.taller",
+      "destination": "/sales/backup-taller-white.html"
+    },
+    {
+      "source": "/backup.taller/",
+      "destination": "/sales/backup-taller-white.html"
+    },
+    {
+      "source": "/backup.taller/index.html",
+      "destination": "/sales/backup-taller-white.html"
+    },
+    {
+      "source": "/backup.taller/white",
+      "destination": "/sales/backup-taller-white.html"
+    },
+    {
       "source": "/",
       "has": [
         {
